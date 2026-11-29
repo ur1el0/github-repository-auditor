@@ -4967,3 +4967,28 @@
 ### 📁 github-repository-auditor
 - `1453d84`: Automated daily audit log
 
+
+## Activity for 2026-11-30
+
+### 📁 dev-wiki
+- `aaeb9ad`: chore(copy): explain acronym naming in Private Vault header
+- `6c30497`: chore(ui): remove duplicate Private Vault button from top-right bar
+- `1438fb7`: fix(nav): point Portfolio link to roosc-zano.vercel.app
+- `9351964`: fix(ui): fix light mode surface/code contrast and enlarge TOC
+- `e24e3b9`: feat(ui): redesign site as 3-column wiki with sidebar, TOC, and directory table
+
+### 📁 github-repository-auditor
+- `214d14d`: Automated daily audit log
+
+### 📁 Portfolio-v2
+- `a299f77`: Merge pull request #20 from ur1el0/feature/engineering-wiki-and-private-vault
+- `dcaae17`: chore(profile): update role title to Full Stack Developer
+- `cb8eeaa`: fix(ui): add Engineering Wiki section heading above archive card
+- `a583174`: fix(ui): add Selected Projects heading above KapitBayan
+- `d726531`: fix(layout): fit left sidebar cleanly in viewport without scrolling
+- `d78674c`: chore(nav): remove Private Vault from sidebar nav
+- `0eaffa7`: fix(layout): prevent sidebar nav clipping at 80% zoom and shorter viewports
+- `93a5dbf`: chore(copy): refine wiki archive phrasing for clarity and tone
+- `067b9b6`: fix(nav): scroll to #wiki section from sidebar Engineering Wiki link
+- `3079ed5`: chore(deploy): keep Portfolio-v2 default site/base on Vercel
+
