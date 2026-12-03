@@ -2,7 +2,7 @@ name: Daily Repo Audit
 
 on:
   schedule:
-    - cron: '0 10,22 * * *' # Runs at 10:00 UTC (6:00 PM PHT) and 22:00 UTC (6:00 AM PHT) every day
+    - cron: '23 4,14 * * *' # Runs at 04:23 UTC (12:23 PM PHT) and 14:23 UTC (10:23 PM PHT) every day
   workflow_dispatch:
 
 jobs:
@@ -30,9 +30,13 @@ jobs:
         run: python audit.py
 
       - name: Commit and push audit.md
+        env:
+          TZ: Asia/Manila
         run: |
           git config --global user.name "ur1el0"
           git config --global user.email "zanoroosc@gmail.com"
           git add audit.md
-          git commit -m "Automated daily audit log" || exit 0
-          git push origin main
+          if ! git diff --cached --quiet; then
+            git commit -m "Automated daily audit log"
+            git push origin main
+          fi
