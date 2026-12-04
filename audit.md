@@ -5032,3 +5032,35 @@
 ### 📁 github-repository-auditor
 - `7c5344b`: Automated daily audit log
 
+
+## Activity for 2026-12-05
+
+### 📁 dev-wiki
+- `31c2bff`: Merge pull request #1 from ur1el0/feature/vault-rate-limit-telemetry
+- `9d928a1`: feat(vault): route requests through rate-limited API with device telemetry
+
+### 📁 collectors-marketplace-sniper
+- `3a03b4a`: Merge pull request #7 from ur1el0/fix/production-audit-medium
+- `f12d231`: docs: record fix/production-audit-medium completion
+- `824591d`: fix: isolate channel rules, tighten URL checks, add heartbeat logs and DB pruning
+- `c01e1c1`: Merge pull request #6 from ur1el0/fix/production-audit-hardening
+- `352f1ea`: docs: record fix/production-audit-hardening completion
+- `00d720a`: fix: harden webhook logging, HTTP response cap, SIGTERM shutdown, and feed name uniqueness
+
+### 📁 ai-cliche-highlighter
+- `aa3db00`: Merge pull request #8 from ur1el0/feature/on-device-rewriter
+
+### 📁 github-repository-auditor
+- `12e9b4d`: Automated daily audit log
+
+### 📁 Portfolio-v2
+- `af6eec2`: Merge pull request #22 from ur1el0/feature/vault-request-endpoint
+- `7c995a0`: feat(api): add rate-limited vault request endpoint with geolocation and device telemetry
+- `9a5c567`: feat(vault): add Upstash Redis rate limiter for vault requests
+- `d066846`: Merge pull request #21 from ur1el0/feature/experience-section
+- `7916565`: docs(cv): update CV with Open iT internship experience
+- `692ca0f`: feat(header): link Open iT in bio to official website
+- `996ec94`: feat(experience): link Open iT to official website
+- `67680b1`: feat(header): add experience nav link and internship bio
+- `751d3a9`: feat(experience): add Open iT internship section to home page
+
