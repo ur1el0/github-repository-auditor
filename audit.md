@@ -5066,3 +5066,60 @@
 ### 📁 github-repository-auditor
 - `ed79adb`: Automated daily audit log
 
+
+## Activity for 2026-12-06
+
+### 📁 skills-connect-the-dots
+- `53709e4`: Merge pull request #4 from ur1el0/fix-sidebar
+- `83e599f`: Update to X in STEP and README.md
+- `486ed9b`: Fix link to documentation references
+- `cd6e2cf`: Update to 3 in STEP and README.md
+- `a9ee273`: Update to 2 in STEP and README.md
+- `3ef20f2`: Update to 1 in STEP and README.md
+- `0c9a18a`: created SIDEBARCOMMIT
+- `43f68bc`: add sidebar to documentation
+- `3ed5a9a`: updated _sidebar.md
+- `0ba0c21`: Initial commit
+
+### 📁 global-web-scraper
+- `ec79e3e`: merge: integrate Milestones 1-3 and pre-ship security/UI audits
+- `e1104fa`: style(web): collapse provider status pills behind summary details
+- `58b52fd`: style(web): apply Playbook 3 anti-slop UI polish and a11y refinements
+- `ae83154`: fix(security): harden SQLite lifecycle, CSRF, body caps, HSTS, and remove dead models
+- `13f0990`: chore(deploy): add Dockerfile, deployment runbook, and Milestone 2 docs
+- `4dd4e3f`: feat(cli): add gws serve command with fail-closed auth startup check
+- `11b9a8f`: feat(web): add FastAPI web UI, operator auth, rate limiting, and JSON API
+- `84c90a0`: feat(cli): add gws search, runs, and sources CLI commands
+- `8237b04`: feat(storage): add SQLite repository with schema migrations and tests
+- `7bd2e39`: feat(providers): add Serper, Brave, and SearXNG adapters with normalizer
+- `12edf8d`: chore(infra): initialize uv project and core domain models
+- `5f8035e`: docs(architecture): initialize Phase 0 kickoff skeleton and ADR-001
+
+### 📁 collectors-marketplace-sniper
+- `5fdb4e4`: Merge pull request #8 from ur1el0/chore/cleanup-and-ci
+- `8058738`: docs: record chore/cleanup-and-ci completion
+- `e08e11f`: ci: add GitHub Actions workflow for pytest and ruff
+- `767f660`: refactor: remove unused mark_seen() in favor of record_listing()
+
+### 📁 ai-cliche-highlighter
+- `390d0e3`: Merge pull request #11 from ur1el0/fix/prod-audit-wave-3
+- `b80397c`: test: stub Node constants for replaceInEditable after Wave 1 merge
+- `29ad839`: Merge branch 'main' into fix/prod-audit-wave-3
+- `d832b8a`: Merge pull request #9 from ur1el0/fix/prod-audit-wave-1
+- `a8c25ba`: Merge remote-tracking branch 'origin/main' into fix/prod-audit-wave-1
+- `57405d5`: build: add minimum_chrome_version 105 and allowlisted release zip script
+- `6de4195`: test: cover replaceInEditable and background service-worker message flow
+- `6df8bc4`: refactor: dedupe suggestion sanitization, reuse regex, and surface cap errors
+- `8fc82f2`: chore: remove dead loader and sync architecture and README docs
+
+### 📁 Sac
+- `69a720b`: Merge pull request #11 from ur1el0/fix/production-audit-hardening
+- `95e3825`: chore: trigger Vercel preview rebuild with frontend rootDirectory
+
+### 📁 KapitBayan
+- `c6eb53f`: fix(security): scope offering_id queryset, throttle public reads, and respect explicit ALLOWED_HOSTS (#352)
+- `a3ba98f`: fix(security): resolve CodeQL alerts and harden media/report/CI surfaces (#351)
+
+### 📁 github-repository-auditor
+- `2618e41`: Automated daily audit log
+
