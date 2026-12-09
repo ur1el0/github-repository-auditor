@@ -5159,4 +5159,33 @@
 
 ### 📁 github-repository-auditor
 - `4f5f12b`: Automated daily audit log
+### 📁 ops-automation-kit
+- `323c444`: feat(content): add 8 production n8n workflow blueprints catalog
+- `c382f29`: feat(renderer): add Setup Guide PDF, cover, thumbnail renderer, CLI, templates, and tests
+- `f58148f`: feat(packager): add SVG diagram, SOP, listing, and zip release packager
+- `e99c0ed`: feat(schema): add n8n blueprint schema, secret guard, QA, and schema tests
+- `1ccd0dc`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
+
+### 📁 dev-cheatsheet-vault
+- `f25ec86`: feat(content): add 6-sheet developer reference catalog and 10 pins
+- `d716258`: feat(renderer): build dual-theme PDFs, cover, thumbnail, pins, and tests
+- `cf5c309`: feat(packager): generate Gumroad and Pinterest copy files
+- `3af371b`: feat(schema): add vault schema, dual-theme QA, and schema tests
+- `bc79c27`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
+
+### 📁 invoice-pdf-studio
+- `b2694ed`: feat(packager): add release zip, Gumroad cover/thumbnail, and E2E tests
+- `10e2503`: feat(server): add localhost-only offline studio UI, HTTP API, and CLI
+- `91679cb`: feat(renderer): add ledger Print-CSS invoice/receipt PDF renderer and samples
+- `7dcd1dd`: feat(core): add InvoiceSpec validation and exact Decimal calculator with tests
+- `f9ff716`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
+
+### 📁 clipvault-ext
+- `b6f5de7`: feat(packager): add release zip, cover/thumbnail, Quickstart PDF, and UI E2E tests
+- `bb8f016`: feat(extension): add MV3 service worker, icons, and XSS-safe popup workbench
+- `5bccb5a`: feat(core): add fail-closed ClipVault schema, store, and exporters with unit tests
+- `5a0c98f`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
+
+### 📁 github-repository-auditor
+- `fee3a50`: Automated daily audit log
 
