@@ -5195,3 +5195,23 @@
 ### 📁 github-repository-auditor
 - `4f9df85`: Automated daily audit log
 
+
+## Activity for 2026-12-11
+
+### 📁 dev-wiki
+- `1cb8b7c`: Merge pull request #2 from ur1el0/feature/swap-fable-nsync
+- `4d442f0`: docs(wiki): swap Fable entries for NSync build log
+
+### 📁 github-repository-auditor
+- `e2b7dd2`: Automated daily audit log
+
+### 📁 Portfolio-v2
+- `da37e99`: chore(assets): use Fable Library dashboard capture for project preview
+- `7348bc9`: Merge pull request #23 from ur1el0/feature/projects-fable-update
+- `4ad8082`: docs(cv): sync latest CV PDF with updated GWA
+- `2be3d05`: docs(cv): update CV with Fable-iOS & Fable replacing NSync
+- `cf58bf1`: docs(projects): update Fable period to Sept 2026 - Present
+- `46247c1`: docs(projects): replace NSync case study with unified Fable entry
+- `d82daba`: style(case-study): style inline markdown links in project articles
+- `259f86c`: chore(assets): replace nsync thumbnail with fable overview preview
+
