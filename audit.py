@@ -1,5 +1,7 @@
 import os
 import re
+import sys
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -28,11 +30,15 @@ if os.path.exists('audit.md'):
     except OSError as exc:
         print(f'Warning: Could not read audit.md for deduplication: {exc}')
 
+include_private = os.getenv('INCLUDE_PRIVATE', '').strip().lower() in {'1', 'true', 'yes'}
+visibility_param = '' if include_private else '&visibility=public'
+since_param = urllib.parse.quote(yesterday_iso, safe='')
+
 repos = []
 fetch_error = None
 try:
     response = requests.get(
-        'https://api.github.com/user/repos?per_page=100&sort=updated',
+        f'https://api.github.com/user/repos?per_page=100&sort=updated{visibility_param}',
         headers=headers,
         timeout=15,
     )
@@ -40,18 +46,22 @@ try:
         repos = response.json()
     else:
         fetch_error = f'GitHub API returned {response.status_code}'
-        print(f'Warning: {fetch_error} - {response.text[:200]}')
+        print(f'Error: {fetch_error} - {response.text[:200]}', file=sys.stderr)
+        sys.exit(1)
 except requests.RequestException as exc:
     fetch_error = f'Network error fetching repositories: {exc}'
-    print(f'Warning: {fetch_error}')
+    print(f'Error: {fetch_error}', file=sys.stderr)
+    sys.exit(1)
 
 new_commits_by_repo = {}
 for repo in repos:
+    if not include_private and repo.get('private'):
+        continue
     repo_full_name = repo.get('full_name')
     if not repo_full_name:
         continue
 
-    commits_url = f'https://api.github.com/repos/{repo_full_name}/commits?since={yesterday_iso}'
+    commits_url = f'https://api.github.com/repos/{repo_full_name}/commits?since={since_param}'
     try:
         commits_response = requests.get(commits_url, headers=headers, timeout=15)
         if commits_response.status_code != 200:
@@ -68,7 +78,8 @@ for repo in repos:
     for commit in commits:
         sha = (commit.get('sha') or '')[:7]
         if sha and sha not in existing_shas:
-            msg = (commit.get('commit', {}).get('message') or '').splitlines()[0]
+            raw_msg = (commit.get('commit') or {}).get('message') or ''
+            msg = (raw_msg.splitlines() or ['(empty commit message)'])[0]
             repo_commits.append((sha, msg))
             existing_shas.add(sha)
 
