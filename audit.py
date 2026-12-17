@@ -30,15 +30,13 @@ if os.path.exists('audit.md'):
     except OSError as exc:
         print(f'Warning: Could not read audit.md for deduplication: {exc}')
 
-include_private = os.getenv('INCLUDE_PRIVATE', '').strip().lower() in {'1', 'true', 'yes'}
-visibility_param = '' if include_private else '&visibility=public'
 since_param = urllib.parse.quote(yesterday_iso, safe='')
 
 repos = []
 fetch_error = None
 try:
     response = requests.get(
-        f'https://api.github.com/user/repos?per_page=100&sort=updated{visibility_param}',
+        'https://api.github.com/user/repos?per_page=100&sort=updated&visibility=public',
         headers=headers,
         timeout=15,
     )
@@ -55,7 +53,7 @@ except requests.RequestException as exc:
 
 new_commits_by_repo = {}
 for repo in repos:
-    if not include_private and repo.get('private'):
+    if repo.get('private') or repo.get('visibility') not in (None, 'public'):
         continue
     repo_full_name = repo.get('full_name')
     if not repo_full_name:

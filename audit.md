@@ -4,7 +4,6 @@
 ### 📁 github-repository-auditor
 - `285280b`: fix: add workflow write permissions and improve script robustness
 
-
 ## Activity for 2026-07-19
 
 ### 📁 Gridy
@@ -27,12 +26,10 @@
 - `e14c1b2`: Automated daily audit log
 - `285280b`: fix: add workflow write permissions and improve script robustness
 
-
 ## Activity for 2026-07-23
 
 ### 📁 github-repository-auditor
 - `8e408fc`: fix: target main branch explicitly in push step
-
 
 ## Activity for 2026-07-24
 
@@ -46,7 +43,6 @@
 
 ### 📁 Gridy
 - `bd34261`: Merge pull request #2 from mikeandrei32/feature/backend-base
-
 
 ## Activity for 2026-07-25
 
@@ -68,28 +64,11 @@
 - `7867058`: fix(navigation): correct route preview validation default
 - `e31fec8`: feat(navigation): add routing provider service:
 
-### 📁 ud-aj
-- `ca81ddb`: feat: customize default settings, memories, and letters for Ruru & Riri
-- `6fec1fb`: feat: replace Saved page with Random Memory shuffler tab
-- `ab630b8`: feat: split content into You and Us pages and remove emojis from interface
-- `a0aa672`: feat: integrate keepsake layout design with horizontal snap carousels and bottom navigation
-- `f2a0d1e`: feat(images): public image assets
-- `b676fe6`: feat: build dynamic falling particles component
-- `e068580`: feat: build floating romantic lofi music player component
-- `59be5f7`: feat: set up glassmorphic design system themes and typography layouts
-- `f7b79ac`: chore: configure project workspace files and technical instructor guidelines
-- `d9493d7`: docs: create technical manual and concepts guide for project
-- `f2225ad`: feat: implement interactive dashboard with gallery timeline and notes
-- `24f57ae`: feat: implement client-side IndexedDB local database and seed data
-- `fcb53b9`: chore: initialize Next.js App Router application configuration
-- `358baa8`: feat: add project custom technical instructor guidelines
-
 ### 📁 github-repository-auditor
 - `0e2c4d0`: Automated daily audit log
 
 ### 📁 Hello-ReactNative
 - `4f08525`: initial commit
-
 
 ## Activity for 2026-07-26
 
@@ -121,7 +100,6 @@
 - `7867058`: fix(navigation): correct route preview validation default
 - `e31fec8`: feat(navigation): add routing provider service:
 
-
 ## Activity for 2026-07-27
 
 ### 📁 github-repository-auditor
@@ -137,7 +115,6 @@
 - `a4664be`: fix(config): initialize gridy_communications in configurations
 - `7aa09e9`: feat(communications): implement Announcement and ActivitySchedule serializers
 - `1399769`: feat(communications): define Announcement and ActivitySchedule models
-
 
 ## Activity for 2026-07-27
 
@@ -171,7 +148,6 @@
 - `652d076`: ci: use primary email for workflow commits to fix contribution attribution
 - `713aa9f`: Automated daily audit log
 - `1474e6e`: Automated daily audit log
-
 
 ## Activity for 2026-07-28
 
@@ -213,7 +189,6 @@
 - `265a0bf`: feat(frontend): create homepage container and route preview form
 - `7d7e3a7`: feat(frontend): create navigation api client helper
 
-
 ## Activity for 2026-07-29
 
 ### 📁 Gridy
@@ -240,31 +215,7 @@
 ### 📁 github-repository-auditor
 - `17c0b9e`: Automated daily audit log
 
-
 ## Activity for 2026-07-30
-
-### 📁 ud-aj
-- `66bbb12`: refactor(ui): update countdown label, fix settings avatar placeholder, and generalize comments to messages
-- `d9b1e0a`: feat(music): link music playlist to exact case-sensitive filenames of imported MP3s
-- `955e6a1`: fix(music): pass null to audio element src attribute when uninitialized
-- `15195ea`: fix(dashboard): update IndexedDB stale asset detector to clear legacy un-nested image paths
-- `56af3fa`: feat(music): re-implement HTML5 audio player with seek bar, volume control, and fallback handling
-- `243c0bf`: feat(data): update track definitions to local mp3 paths with stream fallbacks
-- `da25d29`: fix(music): set Spotify iframe height to 152px for modern embed widget rendering
-- `f94b3bf`: feat(dashboard): prioritize random scope memories and add random moments option to creation form
-- `9dceeb5`: style(images): organize assets into you, us, and randoms subdirectories and update paths
-- `4da1a80`: chore(page): update background music player comment
-- `d0959b5`: refactor(dashboard): update interaction date label, generalize music text, and remove database snapshots section
-- `c00b09e`: fix(data): update default interaction date to January 10
-- `7c4dd06`: chore(config): disable Next.js devIndicators to remove floating badge on screen
-- `618f115`: fix(music): move MusicPlayer to bottom-left to prevent blocking FAB button and add minimize toggle
-- `8ad9302`: fix(data): add Spotify IDs and handle IndexedDB cache invalidation for new image assets
-- `6e1a986`: feat(music): refactor MusicPlayer to use Spotify embed and respect isEnabled prop
-- `baf966f`: fix(data): resolve dashboard compile errors and point placeholders to imported images
-- `30925ec`: style(data): refine default memory comments and static image assets
-- `9993234`: refactor(styles): configure tailwind v4 theme mappings and update particle layer
-- `fc00c2e`: fix(components): resolve unhoisted function access and hydration effect errors
-- `b7b459f`: build: install and configure tailwindcss v4
 
 ### 📁 github-repository-auditor
 - `224f310`: Automated daily audit log
@@ -281,7 +232,6 @@
 - `548ed9a`: Merge pull request #8 from mikeandrei32/feature/bulk-import-residents
 - `6a33fab`: test(auth): add unit test cases for bulk resident CSV import endpoint
 
-
 ## Activity for 2026-07-31
 
 ### 📁 Gridy
@@ -293,74 +243,10 @@
 - `67e6b75`: feat(services): route dashboard summary view to /dashboard/summary/
 - `9b48dca`: feat(services): implement dashboard analytics view class
 
-### 📁 ud-aj
-- `5df3d05`: fix: resolve map pin jumping when hovered
-- `b6af1b6`: fix: remove duplicate memory card captions on Us tab
-- `b55104b`: fix: sync modifications from data.js into IndexedDB on app load
-- `023a692`: refactor: separate Dashboard into views, components, modals, and hooks
-- `130f429`: refactor(ui): remove comments from memory cards and hide duplicate subtitle on Us tab
-- `89d1d50`: feat(milestones): assign May 10 memory to Whitebox Collective and update map pin
-- `41793db`: feat(milestones): add April 18 memory at The Matcha House and map surprise randoms
-- `3dea0dc`: fix(you): clean up deleted you_6 memory from local database on startup
-- `426629e`: feat(timer): display birthday countdown on You tab and hide banners on secondary tabs
-- `3644dcf`: fix(map): enable pointer-events and fallback handler for interactive date pins
-- `3b11982`: fix(audit): resolve ESLint hook errors, map pin badge markup, and state in effect warnings
-- `4056594`: feat(you): populate You tab carousel with 10 default photo memories and auto-sync
-- `9d49fa0`: fix(map): decouple Leaflet initialization from parent render loop using refs
-- `5cfbc7b`: fix(map): enable deep zoom level 19 and auto-fit bounds for Lucena City pins
-- `7624e99`: feat(map): update Lucena City locations for memory milestones
-- `2532126`: feat(map): integrate real interactive Lucena City map with milestone memory pins
-- `cdd8b74`: feat(map): add interactive memory map and purge all emojis in favor of SVG icons
-- `7a06bf4`: feat(auth): implement PasscodeGate lock screen with customizable passcode settings
-- `14a6551`: style(particles): replace text emojis with elegant glowing CSS/SVG bokeh shapes
-- `5b93d9c`: feat: implement June 2 collage grid and persistent audio playback when minimized
-- `cf6a860`: style(music): move player and minimized button position upwards to prevent nav overlay
-- `158945a`: refactor: remove everyday category, remove save feature, and rename anniversary to firstInteractionDate
-- `783cec7`: fix(dashboard): migrate legacy default to January 10, 2026
-- `66bbb12`: refactor(ui): update countdown label, fix settings avatar placeholder, and generalize comments to messages
-- `d9b1e0a`: feat(music): link music playlist to exact case-sensitive filenames of imported MP3s
-- `955e6a1`: fix(music): pass null to audio element src attribute when uninitialized
-- `15195ea`: fix(dashboard): update IndexedDB stale asset detector to clear legacy un-nested image paths
-- `56af3fa`: feat(music): re-implement HTML5 audio player with seek bar, volume control, and fallback handling
-- `243c0bf`: feat(data): update track definitions to local mp3 paths with stream fallbacks
-- `da25d29`: fix(music): set Spotify iframe height to 152px for modern embed widget rendering
-
 ### 📁 github-repository-auditor
 - `5c80dfe`: Automated daily audit log
 
-
 ## Activity for 2026-08-01
-
-### 📁 ud-aj
-- `d618ac5`: feat: automatically sync default letter edits from data.js to Cloud Firestore
-- `abad3e1`: perf: optimize startup speeds using cache-first reads and non-blocking passcode gate
-- `9f031ce`: fix: fall back to Firestore local cache when server connection is offline
-- `0c206af`: fix: resolve duplicate Firestore initialization crash during Next.js hot-reload
-- `d58b037`: fix: enable Firestore persistent local cache for offline reliability
-- `8f8cd4a`: docs: update README with features, tech stack, and setup guides
-- `5084fe7`: feat: migrate database to Cloud Firestore with real-time sync
-- `dfd4326`: feat: add location inputs, GPS fetcher, and interactive map click pinning
-- `5df3d05`: fix: resolve map pin jumping when hovered
-- `b6af1b6`: fix: remove duplicate memory card captions on Us tab
-- `b55104b`: fix: sync modifications from data.js into IndexedDB on app load
-- `023a692`: refactor: separate Dashboard into views, components, modals, and hooks
-- `130f429`: refactor(ui): remove comments from memory cards and hide duplicate subtitle on Us tab
-- `89d1d50`: feat(milestones): assign May 10 memory to Whitebox Collective and update map pin
-- `41793db`: feat(milestones): add April 18 memory at The Matcha House and map surprise randoms
-- `3dea0dc`: fix(you): clean up deleted you_6 memory from local database on startup
-- `426629e`: feat(timer): display birthday countdown on You tab and hide banners on secondary tabs
-- `3644dcf`: fix(map): enable pointer-events and fallback handler for interactive date pins
-- `3b11982`: fix(audit): resolve ESLint hook errors, map pin badge markup, and state in effect warnings
-- `4056594`: feat(you): populate You tab carousel with 10 default photo memories and auto-sync
-- `9d49fa0`: fix(map): decouple Leaflet initialization from parent render loop using refs
-- `5cfbc7b`: fix(map): enable deep zoom level 19 and auto-fit bounds for Lucena City pins
-- `7624e99`: feat(map): update Lucena City locations for memory milestones
-- `2532126`: feat(map): integrate real interactive Lucena City map with milestone memory pins
-- `cdd8b74`: feat(map): add interactive memory map and purge all emojis in favor of SVG icons
-- `7a06bf4`: feat(auth): implement PasscodeGate lock screen with customizable passcode settings
-- `14a6551`: style(particles): replace text emojis with elegant glowing CSS/SVG bokeh shapes
-- `5b93d9c`: feat: implement June 2 collage grid and persistent audio playback when minimized
-- `cf6a860`: style(music): move player and minimized button position upwards to prevent nav overlay
 
 ### 📁 Gridy
 - `cbf5646`: Merge pull request #13 from mikeandrei32/docs/docs-setup
@@ -372,7 +258,6 @@
 ### 📁 github-repository-auditor
 - `62f53b3`: Automated daily audit log
 
-
 ## Activity for 2026-08-02
 
 ### 📁 Gridy
@@ -381,17 +266,6 @@
 
 ### 📁 github-repository-auditor
 - `2f2296b`: Automated daily audit log
-
-### 📁 ud-aj
-- `d618ac5`: feat: automatically sync default letter edits from data.js to Cloud Firestore
-- `abad3e1`: perf: optimize startup speeds using cache-first reads and non-blocking passcode gate
-- `9f031ce`: fix: fall back to Firestore local cache when server connection is offline
-- `0c206af`: fix: resolve duplicate Firestore initialization crash during Next.js hot-reload
-- `d58b037`: fix: enable Firestore persistent local cache for offline reliability
-- `8f8cd4a`: docs: update README with features, tech stack, and setup guides
-- `5084fe7`: feat: migrate database to Cloud Firestore with real-time sync
-- `dfd4326`: feat: add location inputs, GPS fetcher, and interactive map click pinning
-
 
 ## Activity for 2026-08-03
 
@@ -408,7 +282,6 @@
 ### 📁 Gridy
 - `307e0ff`: Merge pull request #14 from mikeandrei32/feature/backend-testing
 - `8d4e503`: feat(config): integrate celery and redis asynchronous task queue
-
 
 ## Activity for 2026-08-04
 
@@ -435,7 +308,6 @@
 
 ### 📁 github-repository-auditor
 - `a53b7dd`: Automated daily audit log
-
 
 ## Activity for 2026-08-05
 
@@ -475,7 +347,6 @@
 - `5f416bd`: feat: added cv & portfolio with tech stack, participations & social links
 - `981f078`: Initial commit
 
-
 ## Activity for 2026-08-07
 
 *No commits recorded across repositories today.*
@@ -501,7 +372,6 @@
 ### 📁 github-repository-auditor
 - `860bcfe`: Automated daily audit log
 
-
 ## Activity for 2026-08-08
 
 ### 📁 github-repository-auditor
@@ -517,7 +387,6 @@
 - `b37355d`: Merge pull request #22 from mikeandrei32/feature/frontend-init
 - `4a3ca60`: fix(auth): secure login flow with HttpOnly cookies
 - `e611e2f`: feat(services): implement document requests list view and api integration
-
 
 ## Activity for 2026-08-09
 
@@ -542,7 +411,6 @@
 
 ### 📁 github-repository-auditor
 - `54463ec`: Automated daily audit log
-
 
 ## Activity for 2026-08-10
 
@@ -583,7 +451,6 @@
 
 ### 📁 github-repository-auditor
 - `7e6512a`: Automated daily audit log
-
 
 ## Activity for 2026-08-11
 
@@ -632,7 +499,6 @@
 - `fe1b71e`: chore(frontend): update vite proxy target to backend port 8001
 - `1a2873f`: fix(navigation): reduce ORS avoid polygon radius and handle 404 gracefully
 
-
 ## Activity for 2026-08-12
 
 ### 📁 Gridy
@@ -652,12 +518,10 @@
 ### 📁 github-repository-auditor
 - `9778875`: Automated daily audit log
 
-
 ## Activity for 2026-08-13
 
 ### 📁 github-repository-auditor
 - `e2cf409`: Automated daily audit log
-
 
 ## Activity for 2026-08-14
 
@@ -692,27 +556,12 @@
 ### 📁 github-repository-auditor
 - `372e231`: Automated daily audit log
 
-
 ## Activity for 2026-08-15
 
 ### 📁 Com
 - `5fa2762`: Merge pull request #7 from ur1el0/feature/calendar-management
 - `fcdfa2d`: feat(dashboard): add inline edit functionality for subjects
 - `68fc50d`: refactor(dashboard): implement responsive 3-column CSS grid layout
-
-### 📁 myfirstlaravelapp
-- `6756992`: chore: stop tracking .agents directory
-- `257ea36`: feat: implement product CRUD with DaisyUI styled views
-- `1e05b11`: feat: add layout and card components for contact page
-- `e693a71`: feat: initialize fresh laravel project
-
-### 📁 myProfileApp
-- `3f36678`: feat: replace placeholder image with actual profile picture
-- `c6c8628`: feat: wrap app layout in ScrollView for smaller screens
-- `73af059`: feat: add interactive Follow button to profile
-- `50c8539`: refactor: extract ProfileCard and Interests into separate components
-- `378c981`: feat: implement main profile UI and styling
-- `c4dd736`: chore: initialize gitignore with project instructions and context
 
 ### 📁 Gridy
 - `b445fd0`: Merge pull request #36 from mikeandrei32/feature/live-queue-dashboard
@@ -748,7 +597,6 @@
 - `962eaf1`: feat(safety): broadcast approved incidents to websocket channel
 - `82ba086`: build(backend): configure daphne and in-memory channel layer
 - `9b96657`: chore(backend): add channels and daphne to requirements
-
 
 ## Activity for 2026-08-16
 
@@ -791,21 +639,6 @@
 - `fcdfa2d`: feat(dashboard): add inline edit functionality for subjects
 - `68fc50d`: refactor(dashboard): implement responsive 3-column CSS grid layout
 
-### 📁 myfirstlaravelapp
-- `6756992`: chore: stop tracking .agents directory
-- `257ea36`: feat: implement product CRUD with DaisyUI styled views
-- `1e05b11`: feat: add layout and card components for contact page
-- `e693a71`: feat: initialize fresh laravel project
-
-### 📁 myProfileApp
-- `3f36678`: feat: replace placeholder image with actual profile picture
-- `c6c8628`: feat: wrap app layout in ScrollView for smaller screens
-- `73af059`: feat: add interactive Follow button to profile
-- `50c8539`: refactor: extract ProfileCard and Interests into separate components
-- `378c981`: feat: implement main profile UI and styling
-- `c4dd736`: chore: initialize gitignore with project instructions and context
-
-
 ## Activity for 2026-08-17
 
 ### 📁 Com
@@ -841,7 +674,6 @@
 
 ### 📁 Lock-Ad-v3
 - `008ecfd`: Merge pull request #13 from ur1el0/refactor/system-audit
-
 
 ## Activity for 2026-08-18
 
@@ -930,7 +762,6 @@
 - `555ab5b`: refactor(hooks): export database row and update types from useAssignments and useEvents
 - `9e512ed`: chore: add .agents to .gitignore
 
-
 ## Activity for 2026-08-19
 
 ### 📁 Gridy
@@ -1006,7 +837,6 @@
 - `4e0bbb6`: refactor(backend): offload FCM push notifications to Celery background workers
 - `80048c5`: feat: implement resident verification search, filtering, and rejection modal UI
 
-
 ## Activity for 2026-08-20
 
 ### 📁 Gridy
@@ -1057,7 +887,6 @@
 - `fe5bc6c`: refactor(ui): add ARIA roles and labels to ApplyModal for screen reader accessibility
 - `c52f884`: test(frontend): integrate Vitest/React Testing Library and add SectionHeader test
 
-
 ## Activity for 2026-08-21
 
 ### 📁 Gridy
@@ -1106,7 +935,6 @@
 ### 📁 github-repository-auditor
 - `9b852cb`: Automated daily audit log
 
-
 ## Activity for 2026-08-22
 
 ### 📁 Gridy
@@ -1141,24 +969,7 @@
 - `690ea16`: Merge pull request #15 from ur1el0/feature/a11y-audit
 - `e09b054`: refactor(frontend): implement semantic ARIA roles and accessibility fixes across core UI
 
-
 ## Activity for 2026-08-23
-
-### 📁 opportunity-sniper
-- `a1364d8`: Update seen scholarships database
-- `a1557f6`: Update seen AI deals database
-- `7289240`: chore: add MIT license
-- `74c904b`: fix: remove unnecessary details
-- `b67c64c`: docs: add README with description + tutorial
-- `0cbb52d`: ci: update workflow commit author to ur1el0 and stage database files
-- `01244ed`: ci: configure workflow to commit AI deals and scholarships databases separately
-- `b04349d`: refactor(sniper): split tracking database into seen_ai_deals.txt and seen_scholarships.txt
-- `e1e238a`: ci: update workflow schedule to run every 3 hours (8 times a day)
-- `8bcc855`: ci: touch seen.txt before staging to prevent pathspec commit errors
-- `d1efbff`: feat: migrate Reddit to RSS feed instead of .json, add request timeouts, and handle missing webhook
-- `07ae34a`: chore: initialize seen links database file
-- `b5ec71a`: chore: add project dependencies list
-- `9abe447`: chore: add gitignore to exclude virtual env and vscode config
 
 ### 📁 github-repository-auditor
 - `8cf1be2`: Merge branch 'main' of https://github.com/ur1el0/github-repository-auditor
@@ -1171,7 +982,6 @@
 - `9c6351e`: refactor(ui): convert HomePage to fullscreen map and inject auth layout router
 - `821ebb4`: feat(ui): extract route planning into dedicated mobile page with bottom nav
 - `d256026`: feat(ui): add RouteContext for global route state management
-
 
 ## Activity for 2026-08-24
 
@@ -1191,12 +1001,8 @@
 ### 📁 github-repository-auditor
 - `f863636`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `48ef530`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `844bdb2`: Automated daily audit log
-
 
 ## Activity for 2026-08-25
 
@@ -1249,17 +1055,10 @@
 ### 📁 github-repository-auditor
 - `8126c9a`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `c6f4b4d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `d5d3a07`: Automated daily audit log
 
-
 ## Activity for 2026-08-26
-
-### 📁 opportunity-sniper
-- `930da99`: Update seen AI deals database
 
 ### 📁 Scrib
 - `d7c98ad`: fix: manual dark mode toggle in tailwind v4
@@ -1276,13 +1075,8 @@
 ### 📁 github-repository-auditor
 - `47b8759`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `f506252`: Update seen AI deals database
-- `e5e88c8`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `878f77f`: Automated daily audit log
-
 
 ## Activity for 2026-08-27
 
@@ -1296,13 +1090,8 @@
 - `c533ef3`: Merge pull request #57 from ur1el0/feature/mobile-queue-screen
 - `c7da2f4`: Merge pull request #56 from ur1el0/feature/change-password
 
-### 📁 opportunity-sniper
-- `31eabbd`: Update seen AI deals database
-- `10a2c4d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `c1596c4`: Automated daily audit log
-
 
 ## Activity for 2026-08-28
 
@@ -1353,12 +1142,8 @@
 ### 📁 github-repository-auditor
 - `3055855`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `8dff0e8`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `807ab4b`: Automated daily audit log
-
 
 ## Activity for 2026-08-29
 
@@ -1384,31 +1169,11 @@
 - `56eda7c`: feat(audit): enforce strict audit logging for issue reports and resident verification
 - `6194de8`: feat(audit): enforce strict audit logging for issue reports and resident verification
 
-### 📁 opportunity-sniper
-- `e4f6420`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `1aba37f`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `23ed352`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `e100117`: Automated daily audit log
-
-### 📁 myfirstlaravelapp
-- `a8c8bfe`: Merge pull request #1 from ur1el0/feat-auth-authorization
-- `b81f23f`: fix: remove hardcoded test password to resolve secret scan finding
-- `b39ee04`: fix: resolve duplicate routes and syntax errors
-- `a573972`: feat: add /secret route as per Laracasts tutorial
-- `d3bdbbf`: test: add tests for authentication and authorization
-- `f50fb33`: feat: add authorization using gates and policies
-- `d3f511f`: feat: implement manual authentication
-- `fdda699`: feat: add user relationship to products
-
-### 📁 opportunity-sniper
-- `5b18c23`: Update seen AI deals database
-- `c6bcd3f`: Update seen AI deals database
 
 ### 📁 Gridy
 - `ad90c49`: Merge pull request #74 from ur1el0/ops/phase25-test-coverage
@@ -1435,13 +1200,7 @@
 ### 📁 github-repository-auditor
 - `ebd270c`: Automated daily audit log
 
-
 ## Activity for 2026-08-30
-
-### 📁 opportunity-sniper
-- `95396c9`: Update seen AI deals database
-- `b6fc1d8`: Update seen AI deals database
-- `70f5db3`: Update seen AI deals database
 
 ### 📁 Gridy
 - `e348788`: Merge pull request #76 from ur1el0/refactor/modular-architecture
@@ -1472,10 +1231,6 @@
 ### 📁 github-repository-auditor
 - `82d2ffc`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `ed604fd`: Update seen AI deals database
-- `eb18a0e`: Update seen AI deals database
-
 ### 📁 Gridy
 - `8b54ec6`: Merge pull request #80 from ur1el0/feature/mobile-schedule-screen
 - `a89e919`: test(mobile): add unit and widget test coverage for schedule feature
@@ -1503,21 +1258,12 @@
 ### 📁 github-repository-auditor
 - `f81b5a1`: Automated daily audit log
 
-
 ## Activity for 2026-08-31
-
-### 📁 opportunity-sniper
-- `e6103f4`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `cafb3a2`: Automated daily audit log
 
-
 ## Activity for 2026-09-01
-
-### 📁 opportunity-sniper
-- `6076bdb`: Update seen AI deals database
-- `3580f25`: Update seen AI deals database
 
 ### 📁 Gridy
 - `06c4d50`: Merge pull request #81 from ur1el0/feature/mobile-register-screen
@@ -1528,16 +1274,8 @@
 ### 📁 github-repository-auditor
 - `db69e11`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `8119bc1`: Update seen AI deals database
-- `0ae9937`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `582990a`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `3926f13`: Update seen AI deals database
-- `654f80b`: Update seen AI deals database
 
 ### 📁 Scrib
 - `b4acbff`: Merge pull request #11 from ur1el0/fix/ui-restart-and-theme
@@ -1554,12 +1292,7 @@
 ### 📁 github-repository-auditor
 - `a229f69`: Automated daily audit log
 
-
 ## Activity for 2026-09-02
-
-### 📁 opportunity-sniper
-- `12d71b5`: Update seen AI deals database
-- `2e50375`: Update seen AI deals database
 
 ### 📁 Gridy
 - `5ed87e5`: Merge pull request #86 from ur1el0/feature/my-reports-screen
@@ -1580,9 +1313,6 @@
 
 ### 📁 github-repository-auditor
 - `a26ebd6`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `217c726`: Update seen AI deals database
 
 ### 📁 Gridy
 - `3afe039`: Merge pull request #90 from ur1el0/feature/my-reports-screen-completion
@@ -1622,18 +1352,10 @@
 ### 📁 github-repository-auditor
 - `22ca27a`: Automated daily audit log
 
-
 ## Activity for 2026-09-03
-
-### 📁 opportunity-sniper
-- `3694920`: Update seen AI deals database
-- `40e80aa`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `29ff538`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `e5e55d5`: Update seen AI deals database
 
 ### 📁 Gridy
 - `d7c5ff9`: Merge pull request #91 from ur1el0/feature/my-reports-screen-completion
@@ -1649,12 +1371,7 @@
 ### 📁 github-repository-auditor
 - `36abdae`: Automated daily audit log
 
-
 ## Activity for 2026-09-04
-
-### 📁 opportunity-sniper
-- `014302f`: Update seen AI deals database
-- `693aeab`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `b91c7e3`: Automated daily audit log
@@ -1673,17 +1390,10 @@
 - `b5d1579`: feat(backend): expose REST endpoints for FAQs and admin notifications
 - `b1730a3`: feat(backend): add persistent FAQ and AdminNotification models
 
-### 📁 opportunity-sniper
-- `d71d5db`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `90ced65`: Automated daily audit log
 
-
 ## Activity for 2026-09-05
-
-### 📁 opportunity-sniper
-- `a52fda2`: Update seen AI deals database
 
 ### 📁 Portfolio-v2
 - `1d021da`: fix(deploy): add vercel.json with legacy peer deps install command
@@ -1749,23 +1459,13 @@
 - `1a701e8`: feat(backend): add purpose field to DocumentRequest and update PDF clearance template
 - `c0d5745`: feat(auth): enforce active official login checks and optimize dashboard aggregation
 
-### 📁 opportunity-sniper
-- `ca6e917`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `9f0fc9c`: Automated daily audit log
 
-
 ## Activity for 2026-09-06
-
-### 📁 opportunity-sniper
-- `835a0d1`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `4192b1a`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `11e6d5f`: Update seen AI deals database
 
 ### 📁 Gridy
 - `1ed6b39`: Merge pull request #98 from ur1el0/feature/citizen-desktop-portal
@@ -1775,13 +1475,7 @@
 ### 📁 github-repository-auditor
 - `acc0e56`: Automated daily audit log
 
-
 ## Activity for 2026-09-07
-
-### 📁 opportunity-sniper
-- `91be548`: Update seen AI deals database
-- `3be6759`: Update seen AI deals database
-- `a33ef2e`: Update seen AI deals database
 
 ### 📁 Gridy
 - `0758bd9`: Merge pull request #101 from ur1el0/feature/architecture-audit-and-docs
@@ -1818,33 +1512,18 @@
 ### 📁 github-repository-auditor
 - `3d2be9f`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `c95f6ea`: Update seen AI deals database
-- `eb3173d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `200d8cb`: Automated daily audit log
 
-
 ## Activity for 2026-09-08
-
-### 📁 opportunity-sniper
-- `ca25afd`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `0c3a390`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `ac0056c`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `7b817e2`: Automated daily audit log
 
-
 ## Activity for 2026-09-09
-
-### 📁 opportunity-sniper
-- `f69749d`: Update seen AI deals database
 
 ### 📁 Fable
 - `ea6dd83`: Merge pull request #1 from ur1el0/feature/phase-1-models
@@ -1871,17 +1550,10 @@
 ### 📁 github-repository-auditor
 - `faa1adb`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `00792d1`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `60c141b`: Automated daily audit log
 
-
 ## Activity for 2026-09-10
-
-### 📁 opportunity-sniper
-- `c882cc9`: Update seen AI deals database
 
 ### 📁 Portfolio-v2
 - `040876f`: refactor(skills): remove celery and redis references across site and metadata
@@ -1907,10 +1579,6 @@
 ### 📁 github-repository-auditor
 - `7b9e825`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `d2cc4fc`: Update seen AI deals database
-- `f78939e`: Update seen AI deals database
-
 ### 📁 Gridy
 - `77ea026`: Merge pull request #108 from ur1el0/feature/cloud-deployment
 - `57d9c76`: feat(backend): configure render build script and staticfiles compatibility
@@ -1926,11 +1594,7 @@
 ### 📁 github-repository-auditor
 - `fc7abb6`: Automated daily audit log
 
-
 ## Activity for 2026-09-11
-
-### 📁 opportunity-sniper
-- `e4ad808`: Update seen AI deals database
 
 ### 📁 Fable-IOS
 - `6f3777e`: docs(lab): add Mac lab runbook, README quickstart, and consistency guarantees
@@ -1960,20 +1624,10 @@
 ### 📁 github-repository-auditor
 - `ee232a7`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `257cea6`: Update seen AI deals database
-- `5e4a5a2`: Update seen AI deals database
-- `7fae731`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `49957f1`: Automated daily audit log
 
-
 ## Activity for 2026-09-12
-
-### 📁 opportunity-sniper
-- `12232df`: Update seen AI deals database
-- `0304a7d`: Update seen AI deals database
 
 ### 📁 Gridy
 - `e356fe2`: Merge pull request #110 from ur1el0/feature/mobile-web-login-ux
@@ -1981,11 +1635,6 @@
 
 ### 📁 github-repository-auditor
 - `00ae106`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `1f5d108`: Update seen AI deals database
-- `592d82f`: Update seen AI deals database
-- `f5cc70d`: Update seen AI deals database
 
 ### 📁 Gridy
 - `73f39c9`: Merge pull request #113 from ur1el0/chore/cleanup-and-docs-alignment
@@ -2016,32 +1665,18 @@
 ### 📁 github-repository-auditor
 - `bae3308`: Automated daily audit log
 
-
 ## Activity for 2026-09-13
-
-### 📁 opportunity-sniper
-- `cb1f6c6`: Update seen AI deals database
-- `7b62a2d`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `4143bcb`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `17c1668`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `16c7ed3`: Automated daily audit log
 
-
 ## Activity for 2026-09-14
-
-### 📁 opportunity-sniper
-- `3cb9046`: Update seen AI deals database
-- `f24cb8d`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `ea5d0b0`: Automated daily audit log
-
 
 ## Activity for 2026-09-15
 
@@ -2057,25 +1692,14 @@
 - `22a1e63`: fix: default to remux_only=True for lossless fast conversion
 - `efbf9c5`: feat: initial commit for MOV to MP4 converter
 
-### 📁 opportunity-sniper
-- `795e65e`: Update seen AI deals database
-- `e1ea025`: Update seen AI deals database
-
 ### 📁 php-cases
 - `bd9d3e0`: initial commit
 
 ### 📁 github-repository-auditor
 - `c1a5b8d`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `71a9a81`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `2c4ca49`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `529d71a`: Update seen AI deals database
-- `0936810`: Update seen AI deals database
 
 ### 📁 Fable-IOS
 - `063a76d`: Merge pull request #3 from ur1el0/feature/fable-system-implementation
@@ -2099,12 +1723,7 @@
 ### 📁 github-repository-auditor
 - `2186ed3`: Automated daily audit log
 
-
 ## Activity for 2026-09-16
-
-### 📁 opportunity-sniper
-- `fb73615`: Update seen AI deals database
-- `1968347`: Update seen AI deals database
 
 ### 📁 Gridy
 - `e63df42`: Merge pull request #114 from ur1el0/docs/harden-technical-documentation
@@ -2114,20 +1733,10 @@
 ### 📁 github-repository-auditor
 - `6acf1f8`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `c2aff84`: Update seen AI deals database
-- `65298bd`: Update seen AI deals database
-- `3133559`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `8e00d71`: Automated daily audit log
 
-
 ## Activity for 2026-09-17
-
-### 📁 opportunity-sniper
-- `3a9e183`: Update seen AI deals database
-- `098f256`: Update seen AI deals database
 
 ### 📁 Portfolio-v2
 - `3bb92a1`: chore(docs): update resume and cv pdf
@@ -2147,10 +1756,6 @@
 ### 📁 github-repository-auditor
 - `8e8b015`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `8c00047`: Update seen AI deals database
-- `f7630c1`: Update seen AI deals database
-
 ### 📁 Fable-IOS
 - `f154b71`: Merge pull request #5 from ur1el0/feature/midterm-presentation
 - `4051a0f`: docs: rebuild midterm documentation report pdf with embedded screenshots
@@ -2165,56 +1770,31 @@
 ### 📁 github-repository-auditor
 - `4da0efd`: Automated daily audit log
 
-
 ## Activity for 2026-09-18
-
-### 📁 opportunity-sniper
-- `ffc5ae6`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `c4ea3fc`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `89be0ad`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `dd5b144`: Automated daily audit log
 
-
 ## Activity for 2026-09-19
-
-### 📁 opportunity-sniper
-- `6dd23f5`: Update seen AI deals database
-- `d8f9a62`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `066fd11`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `1b38374`: Update seen AI deals database
-- `e9c5827`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `11f3c4a`: Automated daily audit log
-
 
 ## Activity for 2026-09-20
 
 ### 📁 github-repository-auditor
 - `496b826`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `a93382b`: Update seen AI deals database
-- `7af27be`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `b3a5907`: Automated daily audit log
 
-
 ## Activity for 2026-09-21
-
-### 📁 opportunity-sniper
-- `3a611cb`: Update seen AI deals database
 
 ### 📁 Gridy
 - `021e245`: Merge pull request #115 from ur1el0/docs/harden-technical-documentation
@@ -2225,42 +1805,21 @@
 ### 📁 github-repository-auditor
 - `49bcb24`: Automated daily audit log
 
-
 ## Activity for 2026-09-22
-
-### 📁 opportunity-sniper
-- `c82fdec`: Update seen AI deals database
-- `9f3459c`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `dc8a776`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `acce26b`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `d538da4`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `242f538`: Update seen AI deals database
-- `869a0cf`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `2fac847`: Automated daily audit log
 
-
 ## Activity for 2026-09-23
-
-### 📁 opportunity-sniper
-- `94993af`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `edb7137`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `294b786`: Update seen AI deals database
-- `9b23ce3`: Update seen AI deals database
-- `9faf907`: Update seen AI deals database
 
 ### 📁 Gridy
 - `4e30d8b`: Merge pull request #121 from ur1el0/feat/document-request-deletion
@@ -2299,7 +1858,6 @@
 
 ### 📁 github-repository-auditor
 - `00f1135`: Automated daily audit log
-
 
 ## Activity for 2026-09-24
 
@@ -2342,13 +1900,7 @@
 ### 📁 github-repository-auditor
 - `01492f3`: Automated daily audit log
 
-
 ## Activity for 2026-09-25
-
-### 📁 opportunity-sniper
-- `7237d5c`: Update seen AI deals database
-- `d02498f`: Update seen AI deals database
-- `a8ee2dd`: Update seen AI deals database
 
 ### 📁 mseuf-offline-ticketing
 - `5764a41`: docs: establish complete system architecture specifications and ADRs
@@ -2364,18 +1916,10 @@
 - `9e8c4c0`: Merge pull request #124 from ur1el0/feature/mobile-resident-verification-registration
 - `826d8ba`: fix(mobile): remove unbounded Spacer and clean up orphaned delimiters in register screen
 
-### 📁 opportunity-sniper
-- `ecd4ce4`: Update seen AI deals database
-- `bcfbb42`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `5aba485`: Automated daily audit log
 
-
 ## Activity for 2026-09-26
-
-### 📁 opportunity-sniper
-- `b6d5db4`: Update seen AI deals database
 
 ### 📁 Gridy
 - `9e33362`: Merge pull request #126 from ur1el0/feature/phase-49-mobile-document-recovery
@@ -2384,20 +1928,6 @@
 - `c3252fb`: Merge pull request #125 from ur1el0/feature/phase-48-multi-barangay-seeding
 - `1898438`: test: verify three-barangay seeding
 - `d536e0e`: feat: seed Barangay Cotta data
-
-### 📁 business-scraper
-- `61bd8a5`: feat: add keyless Hacker News scraper as fallback
-- `6463955`: fix: update TemplateResponse signature for new Starlette versions
-- `0bd1d33`: fix: change default dashboard port from 8000 to 8085 to avoid collisions
-- `7c60486`: chore: track data directory
-- `9757796`: feat: add main entry point
-- `e247a98`: feat: add FastAPI dashboard, templates, and static assets
-- `2a2bd18`: feat: add job scheduler and orchestrator
-- `3488840`: feat: add LLM classifier pipeline
-- `ebdd91b`: feat: add scraper framework and platform implementations
-- `a062b57`: feat: add core architecture (models, config, and database)
-- `6dd9ebc`: chore: add project configuration and environment setup
-- `83574bb`: docs: add enterprise agent documentation and readmes
 
 ### 📁 github-repository-auditor
 - `37efa88`: Automated daily audit log
@@ -2446,20 +1976,10 @@
 - `08ea5a5`: feat: expose barangay primary color
 - `99ef81a`: fix: avoid frontend port 80 conflict
 
-### 📁 leadhunter-privacy
-- `db154cc`: feat: add initial privacy notice in index.html
-
-### 📁 opportunity-sniper
-- `c80ed3d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `b207553`: Automated daily audit log
 
-
 ## Activity for 2026-09-27
-
-### 📁 opportunity-sniper
-- `f38000e`: Update seen AI deals database
 
 ### 📁 Gridy
 - `0bfad68`: Merge pull request #129 from ur1el0/feature/phase-51-auditory-live-queue
@@ -2470,11 +1990,6 @@
 ### 📁 github-repository-auditor
 - `a584bd4`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `a5f2b88`: Update seen AI deals database
-- `fe2520f`: Update seen AI deals database
-- `c03c488`: Update seen AI deals database
-
 ### 📁 mseuf-offline-ticketing
 - `8b5f5d6`: Merge pull request #1 from ur1el0/feature/end-user-roles
 - `dec8277`: docs: align end-user roles across system specs
@@ -2482,12 +1997,10 @@
 ### 📁 github-repository-auditor
 - `6d72aa7`: Automated daily audit log
 
-
 ## Activity for 2026-09-28
 
 ### 📁 github-repository-auditor
 - `671c704`: Automated daily audit log
-
 
 ## Activity for 2026-09-29
 
@@ -2502,19 +2015,11 @@
 - `3785f73`: test(services): cover fee exemption enforcement
 - `1297ad7`: fix(services): enforce clearance fee exemptions
 
-### 📁 opportunity-sniper
-- `5868ce9`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `2847a89`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `025e13e`: Update seen AI deals database
-- `2eff48d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `f78d412`: Automated daily audit log
-
 
 ## Activity for 2026-09-30
 
@@ -2536,19 +2041,11 @@
 - `1ee5f30`: feat(design): implement design system theme and styling tokens
 - `ef01230`: chore(setup): initialize Xcode project structure, assets, and git configuration
 
-### 📁 opportunity-sniper
-- `7611324`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `b2247ac`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `ecff0eb`: Update seen AI deals database
-- `2fda92f`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `9dd5896`: Automated daily audit log
-
 
 ## Activity for 2026-10-01
 
@@ -2565,19 +2062,11 @@
 - `750fb88`: test(auth): cover admin passkey fail-closed behavior
 - `9d5e7b0`: fix(auth): require configured admin passkey
 
-### 📁 opportunity-sniper
-- `585c2e5`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `41ff5fa`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `92ace9f`: Update seen AI deals database
-- `1057611`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `aea2933`: Automated daily audit log
-
 
 ## Activity for 2026-10-02
 
@@ -2593,10 +2082,6 @@
 - `60e1af8`: test(auth): cover resident verification refresh guard
 - `61f3b11`: fix(auth): enforce resident verification on refresh
 
-### 📁 opportunity-sniper
-- `c21c469`: Update seen AI deals database
-- `db20d69`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `68d1266`: Automated daily audit log
 
@@ -2608,12 +2093,8 @@
 - `983117a`: fix(mobile): persist auth tokens securely
 - `10334aa`: chore(mobile): add secure storage plugin setup
 
-### 📁 opportunity-sniper
-- `81d5603`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `3c55f19`: Automated daily audit log
-
 
 ## Activity for 2026-10-03
 
@@ -2625,10 +2106,6 @@
 - `3aa235f`: Merge pull request #138 from ur1el0/feature/audit-sec-09-cors-origin-allowlist
 - `1dc306a`: test(security): enforce CORS origin allowlist
 - `e9f9f42`: fix(config): restrict credentialed CORS origins
-
-### 📁 opportunity-sniper
-- `b06dd85`: Update seen AI deals database
-- `94b112a`: Update seen AI deals database
 
 ### 📁 mseuf-offline-ticketing
 - `b00c523`: Merge pull request #3 from ur1el0/feature/client-app-mvp
@@ -2665,16 +2142,8 @@
 - `b6fad91`: test(documents): cover resident and walk-in PDF output
 - `1aa9fc3`: fix(documents): generate correct walk-in clearance PDFs
 
-### 📁 opportunity-sniper
-- `71f266f`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `05ffc02`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `b6e35ac`: Update seen AI deals database
-- `627ffed`: Update seen AI deals database
-- `456384c`: Update seen AI deals database
 
 ### 📁 Gridy
 - `1b73280`: Merge pull request #141 from ur1el0/feature/audit-priv-12-preserve-audit-events
@@ -2684,11 +2153,7 @@
 ### 📁 github-repository-auditor
 - `e98444f`: Automated daily audit log
 
-
 ## Activity for 2026-10-04
-
-### 📁 opportunity-sniper
-- `0c4d2ca`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `4651620`: Automated daily audit log
@@ -2730,20 +2195,13 @@
 - `11b2211`: fix(backend): correct gate manifest eager loading
 - `24c0ebf`: feat(demo): add isolated local presentation mode
 
-### 📁 opportunity-sniper
-- `a5a988e`: Update seen AI deals database
-
 ### 📁 Portfolio-v2
 - `b22acd9`: docs(projects): update Scrib case study with CV details and architectural truth
 
 ### 📁 github-repository-auditor
 - `6856c45`: Automated daily audit log
 
-
 ## Activity for 2026-10-05
-
-### 📁 opportunity-sniper
-- `8337909`: Update seen AI deals database
 
 ### 📁 Gridy
 - `760f830`: Merge pull request #151 from ur1el0/refactor/frontend-dead-pages
@@ -2767,12 +2225,7 @@
 ### 📁 github-repository-auditor
 - `920aed9`: Automated daily audit log
 
-
 ## Activity for 2026-10-06
-
-### 📁 opportunity-sniper
-- `2227243`: Update seen AI deals database
-- `8f371d6`: Update seen AI deals database
 
 ### 📁 Gridy
 - `5aafab7`: Merge pull request #152 from ur1el0/fix/queue-priority-integrity
@@ -2786,20 +2239,10 @@
 ### 📁 github-repository-auditor
 - `ef1f5f4`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `7f593b3`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `f760c80`: Automated daily audit log
 
-
 ## Activity for 2026-10-07
-
-### 📁 pdf-to-docx
-- `b818518`: fix: preserve PDF appearance in DOCX output
-- `07be75a`: fix: preserve PDF layout in DOCX conversion
-- `09e3ab3`: docs: add PDF to DOCX project guidance
-- `651deff`: feat: implement text-first PDF to DOCX conversion
 
 ### 📁 mseuf-offline-ticketing
 - `a36ffd9`: docs: add presentation and roadmap guides
@@ -2826,9 +2269,6 @@
 - `761811d`: fix(sync): refuse unsupported scan overrides
 - `9ee6b5a`: fix(api): reject manual ticket overrides
 
-### 📁 opportunity-sniper
-- `f355de2`: Update seen AI deals database
-
 ### 📁 Gridy
 - `266d432`: Merge pull request #154 from ur1el0/feature/web-design-token-adoption
 - `41953f9`: refactor(admin): use semantic design tokens in dashboard
@@ -2842,19 +2282,10 @@
 ### 📁 github-repository-auditor
 - `2401aa1`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `eb395be`: Update seen AI deals database
-- `9caba96`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `afd61be`: Automated daily audit log
 
-
 ## Activity for 2026-10-08
-
-### 📁 opportunity-sniper
-- `8e2b56f`: Update seen AI deals database
-- `44d0c59`: Update seen AI deals database
 
 ### 📁 Gridy
 - `590008f`: Merge pull request #156 from ur1el0/feature/mobile-incident-triage
@@ -2871,12 +2302,8 @@
 ### 📁 github-repository-auditor
 - `5a84902`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `ef878d5`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `a28ba58`: Automated daily audit log
-
 
 ## Activity for 2026-10-09
 
@@ -2888,9 +2315,6 @@
 - `405a536`: fix(cors): allow dynamic localhost ports in debug
 - `7d57d53`: fix(api): properly reference model instance in custom ImageField to prevent 500 error on ListViews
 - `92ed2df`: feat(storage): protect resident evidence with authenticated Cloudinary delivery
-
-### 📁 opportunity-sniper
-- `8ed2fa5`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `c3ee485`: Automated daily audit log
@@ -2906,11 +2330,6 @@
 - `1b457e6`: feat(communications): share read-only public announcements
 - `8578b04`: feat(services): add aid and payment review APIs
 - `32b004f`: feat(services): add aid and payment workflow records
-
-### 📁 opportunity-sniper
-- `5b38c97`: Update seen AI deals database
-- `71fcb59`: Update seen scholarships database
-- `a5aa19b`: Update seen AI deals database
 
 ### 📁 Lock-Ad-v3
 - `63070f9`: chore: update project files
@@ -2934,11 +2353,7 @@
 ### 📁 github-repository-auditor
 - `69d6db0`: Automated daily audit log
 
-
 ## Activity for 2026-10-10
-
-### 📁 opportunity-sniper
-- `6c5fe3d`: Update seen AI deals database
 
 ### 📁 profileApp
 - `eaacd11`: feat: add ProfileCard and CustomButton components with dynamic profile list
@@ -2984,29 +2399,15 @@
 ### 📁 github-repository-auditor
 - `1431836`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `37e0460`: Update seen AI deals database
-- `a78b0bb`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `048c9ac`: Automated daily audit log
 
-
 ## Activity for 2026-10-11
-
-### 📁 opportunity-sniper
-- `eebae1f`: Update seen AI deals database
-- `64f5798`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `d9990ff`: Automated daily audit log
 
-
 ## Activity for 2026-10-12
-
-### 📁 opportunity-sniper
-- `4453d4e`: Update seen AI deals database
-- `99b7ccf`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `ad0347a`: Merge pull request #171 from ur1el0/fix/seed-users-command-safety
@@ -3046,12 +2447,7 @@
 ### 📁 github-repository-auditor
 - `f121c74`: Automated daily audit log
 
-
 ## Activity for 2026-10-13
-
-### 📁 opportunity-sniper
-- `8cffc7e`: Update seen AI deals database
-- `76ea4d3`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `d09a263`: Merge pull request #209 from ur1el0/fix/m75-citizen-payment-recipient-load-recovery
@@ -3088,31 +2484,16 @@
 ### 📁 github-repository-auditor
 - `8bda392`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `3ada286`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `501389f`: Automated daily audit log
 
-
 ## Activity for 2026-10-14
-
-### 📁 opportunity-sniper
-- `1bb21c5`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `77a0ae7`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `7b13a5c`: Update seen AI deals database
-- `046853e`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `80b2d62`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `1ae9ff5`: Update seen AI deals database
-- `958cf80`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `13ce01e`: Merge pull request #221 from ur1el0/feature/mobile-searchable-barangay-select
@@ -3148,18 +2529,10 @@
 ### 📁 github-repository-auditor
 - `1bd151f`: Automated daily audit log
 
-
 ## Activity for 2026-10-15
-
-### 📁 opportunity-sniper
-- `256e7ad`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `c273e7d`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `8cb55b9`: Update seen AI deals database
-- `9173dce`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `fb5c03f`: fix(vercel): proxy trailing slash API paths
@@ -3187,7 +2560,6 @@
 
 ### 📁 github-repository-auditor
 - `d7ec616`: Automated daily audit log
-
 
 ## Activity for 2026-10-16
 
@@ -3222,9 +2594,6 @@
 - `15e1448`: fix(ui): keep announcement QR share kit within dialog
 - `2592124`: feat(auth,admin): allow barangay admins to provision and manage field official staff
 - `c6b2ea5`: fix(frontend): add defensive truncation and layout resilience for long data
-
-### 📁 opportunity-sniper
-- `ce6e20b`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `998416e`: Automated daily audit log
@@ -3261,18 +2630,10 @@
 - `6ee181a`: fix: base.py
 - `1c5f267`: fix: models.py
 
-### 📁 opportunity-sniper
-- `62d94c9`: Update seen AI deals database
-- `e14ca87`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `b35e8d7`: Automated daily audit log
 
-
 ## Activity for 2026-10-17
-
-### 📁 opportunity-sniper
-- `a14217e`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `888476b`: Merge pull request #241 from ur1el0/chore/remove-unused-skill-lock
@@ -3295,19 +2656,10 @@
 ### 📁 github-repository-auditor
 - `94bf9b1`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `2075515`: Update seen AI deals database
-- `3e66b0d`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `0fd62d9`: Automated daily audit log
 
-
 ## Activity for 2026-10-18
-
-### 📁 opportunity-sniper
-- `c043298`: Update seen AI deals database
-- `f4d0636`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `96b5e81`: Merge pull request #243 from ur1el0/feat/resident-faq-center
@@ -3351,14 +2703,8 @@
 - `d3b9f6d`: fix(mobile): verify push device registration response
 - `08ad3fa`: fix(notifications): prune unregistered FCM tokens
 
-### 📁 opportunity-sniper
-- `d6fd922`: Update seen AI deals database
-- `2df6f29`: Update seen AI deals database
-- `ae77ac4`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `8f84c22`: Automated daily audit log
-
 
 ## Activity for 2026-10-19
 
@@ -3394,19 +2740,10 @@
 - `3a846d7`: Merge pull request #265 from ur1el0/fix/web-login-separated-entry
 - `cd65b30`: fix(web): separate resident and official sign-in
 
-### 📁 opportunity-sniper
-- `2b9ff09`: Update seen AI deals database
-- `5cdc5f0`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `88ac075`: Automated daily audit log
 
-
 ## Activity for 2026-10-20
-
-### 📁 opportunity-sniper
-- `6a27d05`: Update seen AI deals database
-- `07847c8`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `827f3f0`: Merge pull request #277 from ur1el0/feat/admin-profile
@@ -3443,18 +2780,11 @@
 ### 📁 github-repository-auditor
 - `775357e`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `a74bcee`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `7cadb6b`: Automated daily audit log
 
 ### 📁 OpenIT_Capstone
 - `6fdb82a`: chore(security): untrack frontend .env.development and add safe .env.example
-
-### 📁 opportunity-sniper
-- `f7830da`: Update seen AI deals database
-- `b6e337a`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `0bc2b45`: Merge pull request #280 from ur1el0/fix/mobile-final-login-support-cleanup
@@ -3474,91 +2804,10 @@
 ### 📁 github-repository-auditor
 - `f0108fb`: Automated daily audit log
 
-
 ## Activity for 2026-10-21
-
-### 📁 data-processing-api
-- `3db343d`: Merge pull request #1 from ur1el0/feat/commercial-api-platform
-- `7187155`: docs: record passing GitHub CI run
-- `99302de`: docs: refresh CI verification status
-- `e78823f`: fix: satisfy type checks and test compatibility
-- `13122f5`: style: fix Ruff quality findings
-- `98d65d2`: feat: implement commercial data processing API platform
-
-### 📁 shopify-inventory-alerts
-- `bb03463`: Merge pull request #2 from ur1el0/feature/foundation
-- `7e56746`: ci: configure GitHub Actions workflow, Docker deployment, and health check
-- `c3e22cf`: test: add comprehensive Vitest test suites for rules, notifications, billing, and tenant security
-- `2eed432`: feat: implement embedded Shopify merchant dashboard, inventory catalog, and settings UI
-- `d624912`: feat: implement durable webhook handlers and GDPR compliance
-- `cadf91d`: feat: implement SaaS subscription tiers and Shopify billing integration
-- `cea1d6b`: feat: implement Shopify Admin GraphQL inventory synchronization service
-- `5351ba4`: feat: implement notification system with transactional email adapters and templates
-- `6af5f32`: feat: implement inventory alert rules and threshold evaluation engine
-- `247df2e`: feat: implement Shopify authentication and multi-tenant isolation service
-- `4aad81f`: feat: implement multi-tenant PostgreSQL schema and migrations with Prisma
-- `af010f3`: chore: configure Shopify Remix Vite project toolchain and dependencies
-- `8beda52`: docs: add product requirements, system architecture, database schema, and deployment specifications
-
-### 📁 browser-productivity-extension
-- `973ed04`: Merge pull request #1 from ur1el0/feat/productivity-extension
-- `4636ae9`: chore: configure packaging, icon generation, ci workflow, and release documentation
-- `c2fceb4`: test: add comprehensive automated unit, integration, and component test suite
-- `322e6b4`: feat: implement extension popup and full-page workspace manager
-- `0e62ed2`: feat: build shared ui design system and reusable components
-- `eccb70c`: feat: implement manifest v3 background service worker and extension manifest
-- `74266b5`: feat: implement application service layer and dependency container
-- `ba1c031`: feat: implement browser api infrastructure adapters and licensing verification client
-- `0850206`: feat: implement pure domain models, url normalizer, duplicate detector, and storage schema
-- `13d07b9`: docs: add product requirements, architecture, security, and privacy specifications
-- `30f9061`: chore: initialize build tooling, typescript, and tailwind configuration
-- `88c8885`: chore: initial repository structure
-
-### 📁 website-change-monitor
-- `2146645`: docs: document Actor usage and release process
-- `517c29b`: test: cover monitoring pipeline and safety behavior
-- `fa17aa6`: feat: implement website change monitoring runtime
-- `9cbac4b`: chore: scaffold Apify Actor package and schemas
-
-### 📁 csv-cleaner-pro
-- `3cf29c1`: Merge pull request #1 from ur1el0/feat/desktop-data-cleaning-mvp
-- `7f33101`: docs: document product usage and release readiness
-- `28a55bf`: test: cover cleaning and file workflows
-- `ffc530e`: feat: add desktop and CLI workflows
-- `465e926`: feat: implement local data cleaning workflows
-- `a8250fe`: build: add CI and platform packaging
-- `8e3035c`: chore: initialize main baseline
-
-### 📁 business-automation-kit
-- `e6f57b9`: Merge pull request #1 from ur1el0/feat/commercial-workflow-suite-pr
-- `b5dab5b`: fix: clean n8n runtime files in CI
-- `286e9ff`: ci: validate workflow imports and runtime paths
-- `ef04599`: build: add workflow validation and release packaging
-- `77a5745`: feat: add data synchronization workflow
-- `841bb56`: feat: add business reporting workflow
-- `5d4dbdd`: feat: add customer follow-up workflow
-- `c749ec5`: feat: add invoice follow-up workflow
-- `78982e0`: feat: add appointment reminder workflow
-- `abeaeba`: feat: add customer inquiry workflow
-- `e087b3a`: feat: add shared workflow logic and contracts
-- `a35c4ef`: docs: define business automation product scope
-- `9ed275a`: chore: initialize main branch
-
-### 📁 opportunity-sniper
-- `635de21`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `c99a88d`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `c54813b`: Update seen AI deals database
-- `26e4fac`: Update seen AI deals database
-- `a1d72a2`: Update seen AI deals database
-
-### 📁 website-change-monitor
-- `a82553a`: Merge pull request #1 from ur1el0/feat/ppe-billing-guard
-- `f80ed2b`: docs: document PPE billing and release sequence
-- `4f04efe`: feat: add budget-aware webpage check billing
 
 ### 📁 KapitBayan
 - `3735289`: Merge pull request #292 from ur1el0/fix/mobile-document-catalog-label-test
@@ -3592,28 +2841,13 @@
 - `a278963`: fix(i18n): retain language in admin shell
 - `2ec7500`: fix(i18n): translate admin sidebar
 
-### 📁 website-monitor-test
-- `b05856e`: Merge pull request #1 from ur1el0/ur1el0-patch-1
-- `2ee39ea`: Update title and description for version 2
-- `a608956`: Update title and description for version 2
-- `4a85658`: initial commit
-
-### 📁 shopify-inventory-alerts
-- `7b3a11c`: Merge pull request #4 from ur1el0/feature/foundation
-- `fed6f67`: fix: implement transactional webhook retry state machine
-- `4ceadea`: fix: upgrade Shopify Admin API and webhook version to 2026-10
-
 ### 📁 github-repository-auditor
 - `8e69131`: Automated daily audit log
-
 
 ## Activity for 2026-10-22
 
 ### 📁 github-repository-auditor
 - `4339c87`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `7ff3a48`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `9276b1e`: Merge pull request #295 from ur1el0/docs/admin-list-auto-refresh
@@ -3627,12 +2861,7 @@
 ### 📁 github-repository-auditor
 - `d1cf518`: Automated daily audit log
 
-
 ## Activity for 2026-10-23
-
-### 📁 opportunity-sniper
-- `64b6e8b`: Update seen AI deals database
-- `8ddc135`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `ea15840`: Merge pull request #299 from ur1el0/fix/operator-application-erasure-auth
@@ -3651,12 +2880,7 @@
 ### 📁 github-repository-auditor
 - `e8069f7`: Automated daily audit log
 
-
 ## Activity for 2026-10-24
-
-### 📁 opportunity-sniper
-- `9a4d0b9`: Update seen AI deals database
-- `46c12bb`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `f63b421`: Automated daily audit log
@@ -3664,19 +2888,10 @@
 ### 📁 github-repository-auditor
 - `5e44e7a`: Automated daily audit log
 
-
 ## Activity for 2026-10-25
-
-### 📁 opportunity-sniper
-- `a6f7cf1`: Update seen AI deals database
-- `5bf16ee`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `3ece80b`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `13d1707`: Update seen AI deals database
-- `6c8a977`: Update seen AI deals database
 
 ### 📁 Portfolio-v2
 - `5091b51`: Merge pull request #9 from ur1el0/feature/portfolio-polish
@@ -3692,17 +2907,6 @@
 - `cfd5011`: Merge pull request #5 from ur1el0/feature/security-hardening
 - `9a6ed63`: docs: align Scrib case study with tile solver
 - `68cd5bc`: Improve portfolio identity and search metadata
-
-### 📁 url-checker
-- `20ca8b4`: Merge pull request #3 from ur1el0/feat/monitoring-to-main
-- `a6a48bb`: Merge pull request #2 from ur1el0/feat/monitoring-roadmap
-- `35e9127`: Merge pull request #1 from ur1el0/feat/monitor-controls
-- `7d443ff`: docs: record owner monitoring design and operation
-- `439dc6e`: test: cover monitoring and alert delivery
-- `8c1e320`: feat: complete single-owner monitoring capabilities
-- `39cbc65`: feat: clarify paused monitor status
-- `40fe74f`: feat: add monitor controls and editing
-- `8924b82`: feat: bootstrap self-hosted URL checker
 
 ### 📁 Fable-IOS
 - `8aaaf9d`: Merge pull request #9 from ur1el0/feature/live-data-and-button-wiring
@@ -3730,23 +2934,12 @@
 ### 📁 github-repository-auditor
 - `6cbe85d`: Automated daily audit log
 
-
 ## Activity for 2026-10-26
-
-### 📁 opportunity-sniper
-- `2587c96`: Update seen AI deals database
-- `c323a29`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `a6797d6`: Automated daily audit log
 
-
 ## Activity for 2026-10-27
-
-### 📁 opportunity-sniper
-- `6a42103`: Update seen AI deals database
-- `c73e066`: Update seen AI deals database
-- `da8ab0e`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `7c87009`: docs: add direct APK download and system guide
@@ -3754,15 +2947,8 @@
 ### 📁 github-repository-auditor
 - `bc93c9c`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `a50983f`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `c2c2277`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `3e93fd5`: Update seen AI deals database
-- `c77bc05`: Update seen AI deals database
 
 ### 📁 KapitBayan
 - `de072cc`: Merge pull request #308 from ur1el0/feat/resident-payment-method
@@ -3820,27 +3006,15 @@
 ### 📁 github-repository-auditor
 - `ad14c03`: Automated daily audit log
 
-
 ## Activity for 2026-10-28
-
-### 📁 opportunity-sniper
-- `07f36a0`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `ace2f29`: Automated daily audit log
 
-
 ## Activity for 2026-10-29
-
-### 📁 opportunity-sniper
-- `8dcd9eb`: Update seen AI deals database
-- `8b9f318`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `9e2bc5d`: Automated daily audit log
-
-### 📁 opportunity-sniper
-- `10e97fc`: Update seen AI deals database
 
 ### 📁 Fable-IOS
 - `4392a2a`: Merge pull request #14 from ur1el0/codex/close-production-audit-gaps
@@ -3856,66 +3030,37 @@
 ### 📁 github-repository-auditor
 - `e967683`: Automated daily audit log
 
-
 ## Activity for 2026-10-30
-
-### 📁 opportunity-sniper
-- `2ef03eb`: Update seen scholarships database
-- `27d2b95`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `e5599c6`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `8460c9b`: Update seen AI deals database
-- `2b4e9ca`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `57bc31f`: Automated daily audit log
 
-
 ## Activity for 2026-10-31
-
-### 📁 opportunity-sniper
-- `c11a302`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `d201b03`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `457c29f`: Update seen AI deals database
-- `08f8491`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `535d6e8`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `2b2c0ac`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `82a83b5`: Automated daily audit log
-
 
 ## Activity for 2026-11-01
 
 ### 📁 github-repository-auditor
 - `815667d`: Automated daily audit log
 
-
 ## Activity for 2026-11-02
-
-### 📁 opportunity-sniper
-- `45fc0b4`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `b1bced4`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `0fcb1c3`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `7a9008a`: Automated daily audit log
-
 
 ## Activity for 2026-11-03
 
@@ -3929,46 +3074,27 @@
 - `aadcb2c`: fix(ios): harden catalog and reader data flow
 - `5653837`: fix(auth): equalize missing-user login work
 
-### 📁 opportunity-sniper
-- `d2b9e0f`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `a8d0b87`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `b250f49`: Update seen AI deals database
-- `bbbf8d7`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `d855eb4`: Automated daily audit log
-
 
 ## Activity for 2026-11-04
 
 ### 📁 github-repository-auditor
 - `4b6b12f`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `4947720`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `aa96078`: Automated daily audit log
 
-
 ## Activity for 2026-11-05
-
-### 📁 opportunity-sniper
-- `3134402`: Update seen AI deals database
 
 ### 📁 github-repository-auditor
 - `30eda8a`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `e274f0a`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `e6c0ca6`: Automated daily audit log
-
 
 ## Activity for 2026-11-06
 
@@ -4008,9 +3134,6 @@
 - `0e9667f`: feat(services): limit repeat queues and clarify document receipts
 - `37c938c`: feat(auth): add guardianship, transfers, and login auditing
 
-### 📁 opportunity-sniper
-- `f44df6b`: Update seen AI deals database
-
 ### 📁 Portfolio-v2
 - `dce3256`: Merge pull request #12 from ur1el0/codex/visitor-request-throttle
 - `fd9f8b4`: fix: rate limit visitor alert requests
@@ -4022,13 +3145,8 @@
 ### 📁 github-repository-auditor
 - `139c3cb`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `157d487`: Update seen AI deals database
-- `b53261e`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `b1d5030`: Automated daily audit log
-
 
 ## Activity for 2026-11-07
 
@@ -4044,19 +3162,11 @@
 - `23fe6bd`: fix(ci): sign simulator builds for keychain tests
 - `a1e98c6`: fix(ios): simplify manga reader accessibility modifiers
 
-### 📁 opportunity-sniper
-- `8e3e9c1`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `fb2f2f1`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `8c819a9`: Update seen AI deals database
-- `af523a1`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `03f6948`: Automated daily audit log
-
 
 ## Activity for 2026-11-08
 
@@ -4111,19 +3221,12 @@
 - `048e640`: feat: expose reader preferences to ui
 - `d0d2d82`: feat: persist reader display preferences
 
-### 📁 opportunity-sniper
-- `74948b1`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `1419473`: Automated daily audit log
 
 ### 📁 Fable-IOS
 - `7bc4646`: Merge pull request #33 from ur1el0/feature/deployment-readiness
 - `db582d2`: feat(deploy): add OCI production readiness
-
-### 📁 url-checker
-- `fa33c05`: Merge pull request #4 from ur1el0/feat/oracle-deployment
-- `8a81fc8`: feat(deploy): add private Oracle Cloud setup
 
 ### 📁 KapitBayan
 - `1227bfe`: Merge pull request #316 from ur1el0/fix/document-purpose-urgency-visibility
@@ -4138,27 +3241,14 @@
 - `f417f33`: fix(ui): hydrate metadata-only stories and load uncached initial chapters
 - `db10bae`: test(api): cover health check and on-demand chapter API contracts
 
-### 📁 opportunity-sniper
-- `c5b42cb`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `84f43df`: Automated daily audit log
-
 
 ## Activity for 2026-11-09
 
 ### 📁 mseuf-offline-ticketing
 - `9c17f47`: Merge pull request #11 from ur1el0/fix/admin-event-editor-layout
 - `5c7d177`: docs: add 50% milestone feature gap plan
-
-### 📁 pdf-to-docx
-- `8eb7112`: test: cover editable conversion and add CI
-- `a87f816`: fix: harden public PDF conversion limits
-- `cd16cfc`: feat: prepare converter for free Render hosting
-
-### 📁 opportunity-sniper
-- `081b6d5`: Update seen AI deals database
-- `538ade5`: Update seen AI deals database
 
 ### 📁 Fable
 - `1b3e4a8`: Merge pull request #11 from ur1el0/test/android-backend-smoke
@@ -4171,12 +3261,8 @@
 ### 📁 github-repository-auditor
 - `6a36425`: Automated daily audit log
 
-### 📁 opportunity-sniper
-- `59c2308`: Update seen AI deals database
-
 ### 📁 github-repository-auditor
 - `d43b645`: Automated daily audit log
-
 
 ## Activity for 2026-11-10
 
@@ -4213,18 +3299,6 @@
 - `ce91b67`: docs: update revision evidence and manual
 - `72223f0`: fix(mobile): compress registration evidence images
 - `75cc376`: Merge pull request #317 from ur1el0/audit/sensitive-workflows
-
-### 📁 pdf-to-docx
-- `8bf7be2`: fix: improve editor accessibility and production HSTS
-- `778bc88`: Improve PDF tools responsive design
-- `4718bd4`: feat: ship React PDF editor workspace
-- `89e02ec`: feat: improve PDF editor usability
-- `e9b763b`: feat: add browser-local PDF editor
-
-### 📁 url-checker
-- `5fd2cba`: feat: add anonymous one-time URL checker (#7)
-- `856903e`: feat: add public multi-user beta (#6)
-- `cc4b40a`: feat(security): harden runtime and add verified backups (#5)
 
 ### 📁 Fable
 - `543433e`: Merge pull request #25 from ur1el0/fix/android-ci-gradle-bootstrap
@@ -4269,7 +3343,6 @@
 ### 📁 github-repository-auditor
 - `cfde4ed`: Automated daily audit log
 
-
 ## Activity for 2026-11-11
 
 ### 📁 mseuf-offline-ticketing
@@ -4286,7 +3359,6 @@
 
 ### 📁 github-repository-auditor
 - `2ba7a3b`: Automated daily audit log
-
 
 ## Activity for 2026-11-12
 
@@ -4332,12 +3404,8 @@
 - `5c9a4df`: fix(deploy): allow reviewed pending production migrations
 - `1496adc`: fix(security): update flagged backend dependencies
 
-### 📁 pdf-to-docx
-- `91f8f03`: fix: default PDF conversion to editable Word
-
 ### 📁 github-repository-auditor
 - `023bb2d`: Automated daily audit log
-
 
 ## Activity for 2026-11-13
 
@@ -4381,15 +3449,11 @@
 - `371132c`: refactor(scanner): extract API client core
 - `7592e95`: Merge pull request #24 from ur1el0/feature/mobile-login-profile
 
-### 📁 pdf-to-docx
-- `a3bb4ca`: feat: preserve PDF layout in editable Word output
-
 ### 📁 github-repository-auditor
 - `824e66d`: Automated daily audit log
 
 ### 📁 github-repository-auditor
 - `04c4dfb`: Automated daily audit log
-
 
 ## Activity for 2026-11-14
 
@@ -4436,7 +3500,6 @@
 - `9f79724`: test(health): verify liveness avoids database access
 - `bf6a465`: feat(health): add database-independent liveness check
 
-
 ## Activity for 2026-11-15
 
 ### 📁 github-repository-auditor
@@ -4471,7 +3534,6 @@
 ### 📁 github-repository-auditor
 - `039a75c`: Automated daily audit log
 
-
 ## Activity for 2026-11-16
 
 ### 📁 github-repository-auditor
@@ -4479,7 +3541,6 @@
 
 ### 📁 github-repository-auditor
 - `0f71f60`: Automated daily audit log
-
 
 ## Activity for 2026-11-17
 
@@ -4545,7 +3606,6 @@
 ### 📁 github-repository-auditor
 - `adf530c`: Automated daily audit log
 
-
 ## Activity for 2026-11-18
 
 ### 📁 KapitBayan
@@ -4588,7 +3648,6 @@
 ### 📁 github-repository-auditor
 - `55be549`: Automated daily audit log
 
-
 ## Activity for 2026-11-19
 
 ### 📁 github-repository-auditor
@@ -4596,7 +3655,6 @@
 
 ### 📁 github-repository-auditor
 - `e52c8a9`: Automated daily audit log
-
 
 ## Activity for 2026-11-20
 
@@ -4608,7 +3666,6 @@
 
 ### 📁 github-repository-auditor
 - `215f8de`: Automated daily audit log
-
 
 ## Activity for 2026-11-21
 
@@ -4629,14 +3686,10 @@
 ### 📁 github-repository-auditor
 - `417cbfd`: Automated daily audit log
 
-
 ## Activity for 2026-11-22
 
 ### 📁 github-repository-auditor
 - `ddf4b3d`: Automated daily audit log
-
-### 📁 pdf-to-docx
-- `3b99e40`: Improve PDF-to-DOCX conversion fidelity and default to editable Word output (#2)
 
 ### 📁 KapitBayan
 - `544a7aa`: Merge pull request #348 from ur1el0/fix/security-fortification-hardening
@@ -4668,7 +3721,6 @@
 
 ### 📁 github-repository-auditor
 - `1c0272e`: Automated daily audit log
-
 
 ## Activity for 2026-11-23
 
@@ -4712,40 +3764,10 @@
 ### 📁 github-repository-auditor
 - `8d8d316`: Automated daily audit log
 
-
 ## Activity for 2026-11-24
 
 ### 📁 EUEvent
 - `0460df4`: Merge pull request #32 from ur1el0/docs/system-completion-release
-
-### 📁 Temp
-- `8c43371`: Merge pull request #10 from ur1el0/feature/real-psgc-and-live-pagasa
-- `d27ac75`: Merge pull request #4 from ur1el0/feature/geography-and-alias-matcher
-- `d285eee`: feat: add live pagasa bulletin html parser, ingest endpoint, and tests
-- `1d54683`: feat: load all 82 real philippine province geojson polygons in psgc seed
-- `43cd946`: chore: configure alembic database migrations and container startup upgrade
-- `f4a9b15`: docs: add project overview, local setup, and oracle always-free deployment guide
-- `b454254`: feat: add docker-compose stack and caddy reverse proxy for oracle cloud deployment
-- `4aa9130`: chore: add psycopg driver and multi-arch dockerfiles for backend and frontend
-- `8817c15`: fix: proxy /api/v1 requests via next.config rewrites for single-origin and tunnel access
-- `9798a01`: feat: add maplibre typhoon map, bulletin diff timeline, and area alert dashboard
-- `cb711b7`: feat: add typed domain contracts and fastapi v1 client
-- `2eff61e`: chore: scaffold next.js typescript tailwind and maplibre pwa configuration
-- `5def942`: test: add pagasa adapter, geojson contract, and api integration test suite
-- `35f8b34`: feat: add rest and geojson api routers for storms, areas, alerts, and review queue
-- `0052dbe`: feat: add pagasa tcb ingestion adapter and philippine psgc seed data
-- `7697db3`: feat: add bulletin diff calculator and deduplicated signal-lifted alert matcher
-- `b31ceda`: feat: add area subscription and deduplicated alert delivery log models
-- `04b149b`: feat: add multi-portion psgc area matcher and review queue resolution service
-- `47e4c9e`: feat: add psgc admin area, alias, wind signal, and review queue models
-- `c8a7ec2`: Merge pull request #3 from ur1el0/feature/backend-core-foundation
-- `959b7af`: feat: add health endpoint and core storm schema test suite
-- `3ac8516`: feat: add immutable versioned storm and track point models
-- `1a69505`: chore: configure fastapi settings and sqlalchemy database engine
-- `ed55f48`: Merge pull request #2 from ur1el0/feature/architecture-and-governance
-- `c32050a`: docs: add system architecture specifications and decision records
-- `f1bceb5`: docs: add engineering reference guides and operational playbooks
-- `bd3a703`: chore: initialize dual-os repository baseline
 
 ### 📁 Lock-Ad-v3
 - `a4676bb`: Merge pull request #47 from ur1el0/chore/oss-readiness
@@ -4759,45 +3781,15 @@
 ### 📁 github-repository-auditor
 - `7ea29cc`: Automated daily audit log
 
-
 ## Activity for 2026-11-25
 
 ### 📁 github-repository-auditor
 - `63939fe`: Automated daily audit log
 
-### 📁 website-change-monitor
-- `aa775e5`: Merge pull request #3 from ur1el0/fix/ci-npm-audit
-- `9b8df78`: ci: gate npm audit at high severity for upstream crawlee minimatch advisory
-- `b59e00c`: chore(deps): resolve high and moderate npm audit findings
-- `83ddb15`: Merge pull request #2 from ur1el0/feat/ppe-billing-guard
-
-### 📁 shopify-inventory-alerts
-- `8467fcb`: Merge pull request #6 from ur1el0/feature/foundation
-
-### 📁 data-processing-api
-- `cda0ea9`: Merge pull request #2 from ur1el0/feat/commercial-api-platform
-
-### 📁 browser-productivity-extension
-- `ae53f5b`: Merge pull request #4 from ur1el0/chore/configure-support-email
-- `cb43445`: docs: configure support email in Microsoft Edge Add-ons checklist
-- `8df0dcc`: Merge pull request #2 from ur1el0/fix/cryptographic-licensing
-
-### 📁 csv-cleaner-pro
-- `623f93b`: Merge pull request #3 from ur1el0/chore/configure-support-email
-- `1c476fb`: docs: configure support email kendogolaguer@gmail.com for commercial release
-- `854503a`: Merge pull request #2 from ur1el0/feat/commercial-release-readiness
-
-### 📁 business-automation-kit
-- `c4f50a7`: Merge pull request #2 from ur1el0/feat/commercial-workflow-suite-pr
-
 ### 📁 github-repository-auditor
 - `2e66b6d`: Automated daily audit log
 
-
 ## Activity for 2026-11-26
-
-### 📁 Sac
-- `307f961`: chore: initialize dual-os repository baseline
 
 ### 📁 github-repository-auditor
 - `34fba7d`: Automated daily audit log
@@ -4808,56 +3800,7 @@
 ### 📁 github-repository-auditor
 - `431e06f`: Automated daily audit log
 
-### 📁 shopify-inventory-alerts
-- `eb06dfd`: chore: add Render Blueprint for deployment
-
-### 📁 data-processing-api
-- `315f000`: fix(render): run migrations in dockerCommand for free tier
-- `02bdac7`: chore: add Render Blueprint and normalize Postgres URL for psycopg3
-
-
 ## Activity for 2026-11-27
-
-### 📁 collectors-marketplace-sniper
-- `095a75a`: docs: add agent instructions and initial progress log
-- `1de6443`: chore: bootstrap python project structure and tooling
-
-### 📁 ai-cliche-highlighter
-- `2dba175`: Merge pull request #2 from ur1el0/feature/storage-layer
-- `13cc122`: feat: add validated storage layer and per-site toggle helpers
-- `f0c33fb`: Merge pull request #1 from ur1el0/feature/matcher-engine
-- `cef8270`: feat: implement cliché dictionary and pure matching/replacement engine
-- `806a9a1`: feat: initialize MV3 extension scaffold and least-privilege manifest
-
-### 📁 Fable-API
-- `90f044c`: chore(vercel): configure single FastAPI backend service in vercel.json
-- `8f5d1ac`: feat: add Vercel serverless FastAPI entrypoint and config
-- `a2e3110`: chore: prepare fable-api for Hugging Face Docker Space
-
-### 📁 Sac
-- `da7f377`: Merge pull request #10 from ur1el0/fix/clear-stale-error-banner
-- `98c9642`: feat: add per-ply coach suggestions and Key Suggestions turning-points card
-- `296cafd`: fix: auto-clear stale error banner on fetch success and add dismiss button
-- `f5f8a3e`: Merge pull request #9 from ur1el0/feature/lichess-chesscom-sync
-- `11a7997`: feat: add Lichess and Chess.com username sync UI in import drawer
-- `147c116`: feat: add Lichess and Chess.com public username game sync endpoint
-- `480bbc5`: Merge pull request #8 from ur1el0/feature/vercel-backend-entrypoint
-- `53eb477`: fix: add psycopg driver, pool_pre_ping, and postgres URL normalization
-- `aa3e818`: chore: ignore .vercel directories in root gitignore
-- `bb06b06`: feat: add Vercel serverless FastAPI entrypoint and /tmp SQLite default
-- `91c4b2f`: Merge pull request #7 from ur1el0/feature/puzzle-trainer-and-batch-import
-- `2e5bfe7`: Merge pull request #6 from ur1el0/feature/ci-and-deployment
-- `2207221`: Merge pull request #5 from ur1el0/feature/nextjs-review-viewer
-- `ff27946`: Merge pull request #4 from ur1el0/feature/analysis-jobs-and-api
-- `7f9f910`: Merge pull request #3 from ur1el0/feature/eval-math-and-uci-adapter
-- `1549fdb`: Merge pull request #1 from ur1el0/feature/architecture-and-governance
-- `2fd0896`: feat: add interactive turning-point puzzle trainer, batch import, and annotated PGN export UI
-- `3d2c428`: feat: add batch PGN import, turning-point puzzle feed, and annotated PGN export
-- `20ceb9e`: fix: pluralize stored game count and truncate header game selector
-- `17e7580`: docs: add local development and Docker run instructions to README
-- `e57de47`: ci: add GitHub Actions workflow and Stockfish backend Dockerfile
-- `d1ec962`: feat: add Next.js chess game review viewer, eval bar, chart, and PV explorer
-- `24cc2c7`: feat: add games and versioned analysis REST API endpoints
 
 ### 📁 Fable-PWA
 - `1bf7fd0`: chore: add vercel.json SPA and /api/v1 proxy rewrites
@@ -4870,55 +3813,10 @@
 ### 📁 github-repository-auditor
 - `ca48807`: Automated daily audit log
 
-### 📁 shopify-inventory-alerts
-- `29fd45b`: chore: add Railway deployment config
-
-### 📁 data-processing-api
-- `c6257c7`: fix(railway): remove nested sh -c from startCommand
-- `e9a2ebe`: chore: add Railway deployment config
-
 ### 📁 github-repository-auditor
 - `e8d5710`: Automated daily audit log
 
-
 ## Activity for 2026-11-28
-
-### 📁 collectors-marketplace-sniper
-- `3e9703e`: Merge pull request #5 from ur1el0/feature/systemd-service
-- `1867706`: chore: add systemd --user service template and usage instructions
-- `17914c8`: Merge pull request #4 from ur1el0/feature/v2-monetization-hooks
-- `b46e815`: docs: record feature/v2-monetization-hooks completion
-- `15f1c2c`: feat: add affiliate URL params and per-watchlist notifier routing
-- `844dcb9`: Merge pull request #3 from ur1el0/feature/v2-price-drop-alerts
-- `8a0f57b`: docs: record feature/v2-price-drop-alerts completion
-- `dc1b7f0`: feat: add SQLite price-tracking migration and price-drop re-alerting
-- `9cee1fd`: docs: record feature/v2-multi-notifier completion
-- `4ada50d`: feat: add CompositeNotifier and multi-notifier config fan-out
-- `b2d9b75`: Merge pull request #2 from ur1el0/feature/json-fetcher
-- `d70ea52`: Merge pull request #1 from ur1el0/feature/docs-architecture
-- `5ae3e5a`: docs: record feature/json-fetcher completion
-- `e8540c1`: feat: add configurable JsonFeedFetcher and CLI feed routing
-- `536fb42`: refactor: extract ConditionalHttpClient and RoutingFeedFetcher into fetchers/base
-- `7a7aa0d`: docs: record feature/desktop-notifier completion
-- `e5b1a7f`: feat: add DesktopNotifier using notify-send and wire CLI config
-
-### 📁 ai-cliche-highlighter
-- `e6dd60d`: Merge pull request #7 from ur1el0/fix/ui-overflow-audit
-- `4e10166`: fix: harden UI text wrapping and add full-hostname tooltip
-- `01272c4`: Merge pull request #6 from ur1el0/feature/ci-workflow
-- `c20d02b`: Merge branch 'main' into feature/ci-workflow
-- `8e1aa34`: Merge pull request #5 from ur1el0/feature/icons-docs-checks
-- `039ce80`: Merge branch 'main' into feature/icons-docs-checks
-- `5d664ed`: Merge pull request #4 from ur1el0/feature/popup-and-options
-- `01117fd`: Merge branch 'main' into feature/popup-and-options
-- `99b40c1`: Merge pull request #3 from ur1el0/feature/content-highlighter
-- `745225f`: fix: preserve ShadowRoot focus across popover re-renders to prevent focusout clearing matches
-- `6719982`: test: validate web_accessible_resources matches instead of requiring use_dynamic_url
-- `56877e7`: fix: await ES module scanner import in executeScript and handle status fallback
-- `7ac3455`: fix: remove use_dynamic_url so isolated-world module imports resolve cleanly
-- `c46fe17`: fix: collapse popover to badge when switching active editable fields
-- `a7d4e9f`: ci: add GitHub Actions workflow to run tests on PRs and main
-- `49ecd86`: fix: scope MutationObserver to active field, handle focusout, and resolve outermost editable root
 
 ### 📁 Fable-PWA
 - `63cb1b2`: feat(ui): add 6 iOS reader themes and polish StoryDetail + Account screens
@@ -4936,11 +3834,7 @@
 ### 📁 github-repository-auditor
 - `794a447`: Automated daily audit log
 
-
 ## Activity for 2026-11-29
-
-### 📁 dev-wiki
-- `9438fa0`: feat: initial Engineering Wiki and Private Vault site
 
 ### 📁 skills-communicate-using-markdown-github-foundations
 - `2744b92`: Congratulations!🎉
@@ -4967,15 +3861,7 @@
 ### 📁 github-repository-auditor
 - `1453d84`: Automated daily audit log
 
-
 ## Activity for 2026-11-30
-
-### 📁 dev-wiki
-- `aaeb9ad`: chore(copy): explain acronym naming in Private Vault header
-- `6c30497`: chore(ui): remove duplicate Private Vault button from top-right bar
-- `1438fb7`: fix(nav): point Portfolio link to roosc-zano.vercel.app
-- `9351964`: fix(ui): fix light mode surface/code contrast and enlarge TOC
-- `e24e3b9`: feat(ui): redesign site as 3-column wiki with sidebar, TOC, and directory table
 
 ### 📁 github-repository-auditor
 - `214d14d`: Automated daily audit log
@@ -4995,7 +3881,6 @@
 ### 📁 github-repository-auditor
 - `0dd7355`: Automated daily audit log
 
-
 ## Activity for 2026-12-01
 
 ### 📁 skills-secure-repository-supply-chain-github-foundations
@@ -5013,7 +3898,6 @@
 ### 📁 github-repository-auditor
 - `658877a`: Automated daily audit log
 
-
 ## Activity for 2026-12-02
 
 *No commits recorded across repositories today.*
@@ -5026,29 +3910,12 @@
 - `4ee65a0`: chore: harden daily audit script and workflow reliability
 - `079354f`: Automated daily audit log
 
-
 ## Activity for 2026-12-04
 
 ### 📁 github-repository-auditor
 - `7c5344b`: Automated daily audit log
 
-
 ## Activity for 2026-12-05
-
-### 📁 dev-wiki
-- `31c2bff`: Merge pull request #1 from ur1el0/feature/vault-rate-limit-telemetry
-- `9d928a1`: feat(vault): route requests through rate-limited API with device telemetry
-
-### 📁 collectors-marketplace-sniper
-- `3a03b4a`: Merge pull request #7 from ur1el0/fix/production-audit-medium
-- `f12d231`: docs: record fix/production-audit-medium completion
-- `824591d`: fix: isolate channel rules, tighten URL checks, add heartbeat logs and DB pruning
-- `c01e1c1`: Merge pull request #6 from ur1el0/fix/production-audit-hardening
-- `352f1ea`: docs: record fix/production-audit-hardening completion
-- `00d720a`: fix: harden webhook logging, HTTP response cap, SIGTERM shutdown, and feed name uniqueness
-
-### 📁 ai-cliche-highlighter
-- `aa3db00`: Merge pull request #8 from ur1el0/feature/on-device-rewriter
 
 ### 📁 github-repository-auditor
 - `12e9b4d`: Automated daily audit log
@@ -5066,7 +3933,6 @@
 ### 📁 github-repository-auditor
 - `ed79adb`: Automated daily audit log
 
-
 ## Activity for 2026-12-06
 
 ### 📁 skills-connect-the-dots
@@ -5081,41 +3947,6 @@
 - `3ed5a9a`: updated _sidebar.md
 - `0ba0c21`: Initial commit
 
-### 📁 global-web-scraper
-- `ec79e3e`: merge: integrate Milestones 1-3 and pre-ship security/UI audits
-- `e1104fa`: style(web): collapse provider status pills behind summary details
-- `58b52fd`: style(web): apply Playbook 3 anti-slop UI polish and a11y refinements
-- `ae83154`: fix(security): harden SQLite lifecycle, CSRF, body caps, HSTS, and remove dead models
-- `13f0990`: chore(deploy): add Dockerfile, deployment runbook, and Milestone 2 docs
-- `4dd4e3f`: feat(cli): add gws serve command with fail-closed auth startup check
-- `11b9a8f`: feat(web): add FastAPI web UI, operator auth, rate limiting, and JSON API
-- `84c90a0`: feat(cli): add gws search, runs, and sources CLI commands
-- `8237b04`: feat(storage): add SQLite repository with schema migrations and tests
-- `7bd2e39`: feat(providers): add Serper, Brave, and SearXNG adapters with normalizer
-- `12edf8d`: chore(infra): initialize uv project and core domain models
-- `5f8035e`: docs(architecture): initialize Phase 0 kickoff skeleton and ADR-001
-
-### 📁 collectors-marketplace-sniper
-- `5fdb4e4`: Merge pull request #8 from ur1el0/chore/cleanup-and-ci
-- `8058738`: docs: record chore/cleanup-and-ci completion
-- `e08e11f`: ci: add GitHub Actions workflow for pytest and ruff
-- `767f660`: refactor: remove unused mark_seen() in favor of record_listing()
-
-### 📁 ai-cliche-highlighter
-- `390d0e3`: Merge pull request #11 from ur1el0/fix/prod-audit-wave-3
-- `b80397c`: test: stub Node constants for replaceInEditable after Wave 1 merge
-- `29ad839`: Merge branch 'main' into fix/prod-audit-wave-3
-- `d832b8a`: Merge pull request #9 from ur1el0/fix/prod-audit-wave-1
-- `a8c25ba`: Merge remote-tracking branch 'origin/main' into fix/prod-audit-wave-1
-- `57405d5`: build: add minimum_chrome_version 105 and allowlisted release zip script
-- `6de4195`: test: cover replaceInEditable and background service-worker message flow
-- `6df8bc4`: refactor: dedupe suggestion sanitization, reuse regex, and surface cap errors
-- `8fc82f2`: chore: remove dead loader and sync architecture and README docs
-
-### 📁 Sac
-- `69a720b`: Merge pull request #11 from ur1el0/fix/production-audit-hardening
-- `95e3825`: chore: trigger Vercel preview rebuild with frontend rootDirectory
-
 ### 📁 KapitBayan
 - `c6eb53f`: fix(security): scope offering_id queryset, throttle public reads, and respect explicit ALLOWED_HOSTS (#352)
 - `a3ba98f`: fix(security): resolve CodeQL alerts and harden media/report/CI surfaces (#351)
@@ -5125,19 +3956,7 @@
 ### 📁 github-repository-auditor
 - `9823f5a`: Automated daily audit log
 
-
 ## Activity for 2026-12-07
-
-### 📁 global-web-scraper
-- `d2587e9`: merge: integrate Milestone 4 multi-user SaaS, Postgres storage, OAuth, and PayMongo billing
-- `966e68f`: merge: integrate GitHub Actions CI workflow
-- `814b9a3`: feat(web): add register/billing UI, quota indicators, Render blueprint, and deployment guide
-- `b6437cb`: feat(saas): add multi-user auth, quotas, shared query cache, exports, and PayMongo billing
-- `28db3ff`: feat(storage): add multi-tenant SQLite and PostgreSQL repositories with cache and payment tables
-- `21d4bf7`: docs(adr): add ADR-002 for multi-tenant SaaS, Postgres storage, and PayMongo
-
-### 📁 ai-cliche-highlighter
-- `a87efd7`: feat: auto-activate scanner via content_scripts and preserve focus on toolbar blur (#12)
 
 ### 📁 KapitBayan
 - `add3cd1`: docs(presentations): add SUS evaluation materials and ignore local agent state (#354)
@@ -5148,59 +3967,24 @@
 ### 📁 github-repository-auditor
 - `900e151`: Automated daily audit log
 
-
 ## Activity for 2026-12-08
 
 ### 📁 github-repository-auditor
 - `f5e331a`: Automated daily audit log
 
-
 ## Activity for 2026-12-09
 
 ### 📁 github-repository-auditor
 - `4f5f12b`: Automated daily audit log
-### 📁 ops-automation-kit
-- `323c444`: feat(content): add 8 production n8n workflow blueprints catalog
-- `c382f29`: feat(renderer): add Setup Guide PDF, cover, thumbnail renderer, CLI, templates, and tests
-- `f58148f`: feat(packager): add SVG diagram, SOP, listing, and zip release packager
-- `e99c0ed`: feat(schema): add n8n blueprint schema, secret guard, QA, and schema tests
-- `1ccd0dc`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
-
-### 📁 dev-cheatsheet-vault
-- `f25ec86`: feat(content): add 6-sheet developer reference catalog and 10 pins
-- `d716258`: feat(renderer): build dual-theme PDFs, cover, thumbnail, pins, and tests
-- `cf5c309`: feat(packager): generate Gumroad and Pinterest copy files
-- `3af371b`: feat(schema): add vault schema, dual-theme QA, and schema tests
-- `bc79c27`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
-
-### 📁 invoice-pdf-studio
-- `b2694ed`: feat(packager): add release zip, Gumroad cover/thumbnail, and E2E tests
-- `10e2503`: feat(server): add localhost-only offline studio UI, HTTP API, and CLI
-- `91679cb`: feat(renderer): add ledger Print-CSS invoice/receipt PDF renderer and samples
-- `7dcd1dd`: feat(core): add InvoiceSpec validation and exact Decimal calculator with tests
-- `f9ff716`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
-
-### 📁 clipvault-ext
-- `b6f5de7`: feat(packager): add release zip, cover/thumbnail, Quickstart PDF, and UI E2E tests
-- `bb8f016`: feat(extension): add MV3 service worker, icons, and XSS-safe popup workbench
-- `5bccb5a`: feat(core): add fail-closed ClipVault schema, store, and exporters with unit tests
-- `5a0c98f`: docs(scaffold): initialize Phase 0 repository skeleton and ADR-001
-
 ### 📁 github-repository-auditor
 - `fee3a50`: Automated daily audit log
-
 
 ## Activity for 2026-12-10
 
 ### 📁 github-repository-auditor
 - `4f9df85`: Automated daily audit log
 
-
 ## Activity for 2026-12-11
-
-### 📁 dev-wiki
-- `1cb8b7c`: Merge pull request #2 from ur1el0/feature/swap-fable-nsync
-- `4d442f0`: docs(wiki): swap Fable entries for NSync build log
 
 ### 📁 github-repository-auditor
 - `e2b7dd2`: Automated daily audit log
@@ -5215,7 +3999,6 @@
 - `d82daba`: style(case-study): style inline markdown links in project articles
 - `259f86c`: chore(assets): replace nsync thumbnail with fable overview preview
 
-
 ## Activity for 2026-12-12
 
 ### 📁 github-repository-auditor
@@ -5226,12 +4009,10 @@
 ### 📁 github-repository-auditor
 - `4645361`: Automated daily audit log
 
-
 ## Activity for 2026-12-13
 
 ### 📁 github-repository-auditor
 - `5317284`: Automated daily audit log
-
 
 ## Activity for 2026-12-14
 
@@ -5242,9 +4023,7 @@
 ### 📁 github-repository-auditor
 - `975201b`: Automated daily audit log
 
-
 ## Activity for 2026-12-17
 
 ### 📁 github-repository-auditor
 - `c469d7e`: fix(ci): pass ephemeral git auth header when pushing audit log
-
