@@ -41,12 +41,14 @@ jobs:
       - name: Commit and push audit.md
         env:
           TZ: Asia/Manila
+          PUSH_TOKEN: ${{ secrets.GH_PAT || github.token }}
         run: |
-          git config --global user.name "ur1el0"
-          git config --global user.email "zanoroosc@gmail.com"
+          git config user.name "ur1el0"
+          git config user.email "zanoroosc@gmail.com"
           git add audit.md
           if ! git diff --cached --quiet; then
             git commit -m "Automated daily audit log"
-            git pull --rebase origin main
-            git push origin main
+            AUTH_HEADER=$(printf "x-access-token:%s" "$PUSH_TOKEN" | base64 -w0)
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" pull --rebase origin main
+            git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_HEADER}" push origin main
           fi
