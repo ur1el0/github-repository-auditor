@@ -4105,3 +4105,17 @@
 ### 📁 github-repository-auditor
 - `14ffdc9`: Automated daily audit log
 
+
+## Activity for 2026-12-27
+
+### 📁 Portfolio
+- `31e3d6e`: Merge pull request #2 from ur1el0/docs/scribbage-project
+- `d87cd4b`: docs: add Scribbage project summary
+
+### 📁 mov-to-mp4
+- `7ac0269`: Merge pull request #1 from ur1el0/fix/ffmpeg-subtitle-escaping
+- `4a0524c`: fix(captions): isolate FFmpeg subtitle path in temp dir and ignore captions/
+
+### 📁 github-repository-auditor
+- `0d6aabf`: Automated daily audit log
+
